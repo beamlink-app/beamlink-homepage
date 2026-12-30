@@ -645,6 +645,9 @@ td {
 .cmd-row + .cmd-row {
   margin-top: 8px;
 }
+.download-platform + .cmd-row {
+  margin-top: 16px;
+}
 
 .page-content .cmd-row code {
   flex: 1;

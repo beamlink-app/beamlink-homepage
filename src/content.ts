@@ -322,7 +322,7 @@ export const ko: SiteContent = {
   },
   install: {
     title: "설치",
-    lead: "Mac 앱은 Apple 공증을 받았고, 새 버전은 앱 안에서 업데이트됩니다.",
+    lead: "새 버전은 앱 안에서 업데이트됩니다.",
     steps: [
       {
         title: "두 기기에 설치",

@@ -23,7 +23,6 @@
         checksumLabel: "SHA-256 체크섬",
         checksumCopy: "복사",
         checksumCopied: "복사됨",
-        brewMeta: "개발자 추천 · Gatekeeper 경고 없이 바로 실행",
         brewNote:
           "이 방법으로 설치하면 아래 1~2단계는 건너뛰고 3~4단계(실행·권한 허용)만 진행하면 됩니다.",
         installHeading: "설치 및 첫 실행",
@@ -56,8 +55,6 @@
         checksumLabel: "SHA-256 checksum",
         checksumCopy: "Copy",
         checksumCopied: "Copied",
-        brewMeta:
-          "Recommended for developers · launches with no Gatekeeper warning",
         brewNote:
           "With this method, skip steps 1–2 below and do steps 3–4 (open BeamLink and allow permissions).",
         installHeading: "Install and first launch",

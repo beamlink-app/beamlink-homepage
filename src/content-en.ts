@@ -199,7 +199,7 @@ export const en: SiteContent = {
   },
   install: {
     title: "Install",
-    lead: "The Mac app is notarized by Apple, and new versions install from inside the app.",
+    lead: "New versions install from inside the app.",
     steps: [
       {
         title: "Install on both devices",
