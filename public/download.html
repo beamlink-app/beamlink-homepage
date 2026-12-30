@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko" data-page="download">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>다운로드 · BeamLink</title>
+<meta name="description" content="BeamLink Mac 호스트와 Android 앱 다운로드 페이지입니다. DMG 직접 설치와 Homebrew cask 설치 두 가지 방법, 설치 후 화면 기록·입력 모니터링 권한 허용까지 단계별로 안내합니다." />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="canonical" href="https://getbeamlink.com/download" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="BeamLink" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://getbeamlink.com/download" />
+<meta property="og:title" content="다운로드 · BeamLink" />
+<meta property="og:description" content="BeamLink Mac 호스트와 Android 앱 다운로드 페이지입니다. DMG 직접 설치와 Homebrew cask 설치 두 가지 방법, 설치 후 화면 기록·입력 모니터링 권한 허용까지 단계별로 안내합니다." />
+<meta property="og:image" content="https://getbeamlink.com/assets/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="다운로드 · BeamLink" />
+<meta name="twitter:description" content="BeamLink Mac 호스트와 Android 앱 다운로드 페이지입니다. DMG 직접 설치와 Homebrew cask 설치 두 가지 방법, 설치 후 화면 기록·입력 모니터링 권한 허용까지 단계별로 안내합니다." />
+<meta name="twitter:image" content="https://getbeamlink.com/assets/og.jpg" />
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem("beamlink-theme");
+      if (stored === "light" || stored === "dark") {
+        document.documentElement.setAttribute("data-theme", stored);
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="/fonts/WantedSans-Site.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/site.css" />
+</head>
+<body>
+<a class="skip-link" href="#main" data-ko="본문으로 건너뛰기" data-en="Skip to content">본문으로 건너뛰기</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/" aria-label="BeamLink 홈" data-aria-ko="BeamLink 홈" data-aria-en="BeamLink home"><img src="/assets/logo.png" alt="" width="24" height="24" /><span>BeamLink</span></a>
+    <nav class="nav-links" aria-label="주 메뉴" data-aria-ko="주 메뉴" data-aria-en="Main menu"><a class="nav-link" href="/#features" data-ko="화면 제어" data-en="Screen control">화면 제어</a><a class="nav-link" href="/#workspace" data-ko="워크스페이스" data-en="Workspace">워크스페이스</a><a class="nav-link" href="/#security" data-ko="보안" data-en="Security">보안</a><a class="nav-link" href="/#faq" data-ko="FAQ" data-en="FAQ">FAQ</a><a class="nav-link" href="/changelog" data-ko="변경 내역" data-en="Changelog">변경 내역</a><a class="nav-link" href="/troubleshooting" data-ko="문제 해결" data-en="Troubleshooting">문제 해결</a></nav>
+    <div class="topbar-actions">
+      <a class="icon-btn" href="https://github.com/beamlink-app" target="_blank" rel="noopener noreferrer" aria-label="GitHub 저장소" data-aria-ko="GitHub 저장소" data-aria-en="GitHub repository"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a><button class="icon-btn" type="button" data-lang-toggle aria-label="언어 전환" data-aria-ko="언어 전환" data-aria-en="Change language">EN</button>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="테마 전환" data-aria-ko="테마 전환" data-aria-en="Toggle theme"><span class="theme-toggle-sun"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="theme-toggle-moon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></button>
+      <a class="btn btn-primary" href="/download" data-ko="다운로드" data-en="Download">다운로드</a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" data-nav-toggle aria-label="메뉴" data-aria-ko="메뉴" data-aria-en="Menu"><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span></button>
+    </div>
+  </div>
+  <div class="nav-drawer" data-nav-drawer><a class="nav-link" href="/#features" data-ko="화면 제어" data-en="Screen control">화면 제어</a><a class="nav-link" href="/#workspace" data-ko="워크스페이스" data-en="Workspace">워크스페이스</a><a class="nav-link" href="/#security" data-ko="보안" data-en="Security">보안</a><a class="nav-link" href="/#faq" data-ko="FAQ" data-en="FAQ">FAQ</a><a class="nav-link" href="/changelog" data-ko="변경 내역" data-en="Changelog">변경 내역</a><a class="nav-link" href="/troubleshooting" data-ko="문제 해결" data-en="Troubleshooting">문제 해결</a></div>
+</header>
+<main class="main" id="main">
+<div class="wrap">
+  <header class="page-header">
+    <h1 class="page-title" data-i18n="title">다운로드</h1>
+    <p class="page-subtitle" data-i18n="subtitle">BeamLink는 가입이나 계정 없이 바로 사용할 수 있습니다.</p>
+  </header>
+
+  <div class="page-content">
+  <!-- Mac 호스트 -->
+  <div class="download-card">
+    <div class="download-platform">
+      <span class="name">BeamLink for Mac</span>
+    </div>
+    <p class="download-meta">
+      <span class="pill" id="version-pill">v0.10.0-beta.11</span>
+      <span id="release-date" hidden></span>
+      <span data-i18n="macMeta">호스트(제어받는 기기)용 · Apple Silicon</span>
+    </p>
+    <a class="btn btn-primary" href="/download/BeamLink-0.10.0-beta.11.dmg" id="download-link" data-i18n="downloadBtn">다운로드 (DMG)</a>
+    <p class="download-size">
+      <code id="dmg-name">BeamLink-0.10.0-beta.11.dmg</code> ·
+      <span data-i18n="downloadSize">약 25MB · macOS 14 Sonoma 이상</span>
+    </p>
+    <p class="checksum" id="checksum-block" hidden>
+      <span class="checksum-label" data-i18n="checksumLabel">SHA-256 체크섬</span>
+      <code class="checksum-value" id="checksum-value"></code>
+      <button class="checksum-copy" type="button" id="checksum-copy" data-i18n="checksumCopy">복사</button>
+    </p>
+  </div>
+
+  <!-- Homebrew -->
+  <div class="download-card">
+    <div class="download-platform">
+      <span class="name">Homebrew</span>
+    </div>
+    <p class="download-meta" data-i18n="brewMeta">개발자 추천 · Gatekeeper 경고 없이 바로 실행</p>
+    <div class="cmd-row">
+      <code>brew tap beamlink-app/beamlink</code>
+      <button class="cmd-copy" type="button" aria-label="명령어 복사">
+        <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </button>
+    </div>
+    <div class="cmd-row">
+      <code>brew trust beamlink-app/beamlink</code>
+      <button class="cmd-copy" type="button" aria-label="명령어 복사">
+        <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </button>
+    </div>
+    <div class="cmd-row">
+      <code>brew install --cask beamlink</code>
+      <button class="cmd-copy" type="button" aria-label="명령어 복사">
+        <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </button>
+    </div>
+    <p class="download-size" data-i18n="brewNote">이 방법으로 설치하면 아래 1~2단계는 건너뛰고 3~4단계(실행·권한 허용)만 진행하면 됩니다.</p>
+  </div>
+
+  <h2 data-i18n="installHeading">설치 및 첫 실행</h2>
+  <ol class="step-list">
+    <li data-i18n="step1">다운로드한 DMG 파일을 더블클릭해 엽니다.</li>
+    <li data-i18n="step2">열린 창에서 <strong>BeamLink</strong>를 <strong>Applications</strong> 폴더로 드래그합니다.</li>
+    <li data-i18n="step3">Launchpad 또는 Applications에서 BeamLink를 실행합니다. 처음 한 번 "인터넷에서 다운로드한 앱입니다" 확인 창이 뜨면 <strong>열기</strong>를 누릅니다.</li>
+    <li data-i18n="step5">최초 실행 시 <strong>화면 기록</strong> 및 <strong>손쉬운 사용</strong> 권한을 요청합니다. 두 권한 모두 허용해야 원격 제어가 동작합니다.</li>
+  </ol>
+
+  <h2 data-i18n="sysReqHeading">시스템 요구사항</h2>
+  <div class="sys-req">
+    <span class="tag" data-i18n="sysReq1">macOS 14 Sonoma 이상</span>
+    <span class="tag" data-i18n="sysReq2">Apple Silicon (M1 이상)</span>
+    <span class="tag" data-i18n="sysReq3">동일 네트워크 (또는 Tailscale)</span>
+  </div>
+
+  <h2 data-i18n="androidHeading">Android 클라이언트</h2>
+  <p data-i18n="androidBody">제어하는 기기(폰/태블릿)용 Android 앱은 <a href="https://play.google.com/store/apps/details?id=com.getbeamlink" target="_blank" rel="noopener">Google Play</a>에서 다운로드할 수 있습니다.</p>
+
+  <div class="contact" data-i18n="contact">
+    설치에 문제가 있거나 경고 화면이 다르게 나타난다면 help@getbeamlink.com 으로 알려주세요.
+  </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-copy">© 2026 BeamLink · Apache-2.0</p>
+    <nav class="footer-links" aria-label="푸터" data-aria-ko="푸터" data-aria-en="Footer"><a class="footer-link" href="/download" aria-current="page" data-ko="다운로드" data-en="Download">다운로드</a><a class="footer-link" href="/changelog" data-ko="변경 내역" data-en="Changelog">변경 내역</a><a class="footer-link" href="/troubleshooting" data-ko="문제 해결" data-en="Troubleshooting">문제 해결</a><a class="footer-link" href="/terms" data-ko="이용약관" data-en="Terms">이용약관</a><a class="footer-link" href="/privacy" data-ko="개인정보처리방침" data-en="Privacy">개인정보처리방침</a><a class="footer-link" href="mailto:help@getbeamlink.com" data-ko="문의" data-en="Contact">문의</a></nav>
+  </div>
+</footer>
+
+<script>
+  // version.json에서 버전/릴리즈 노트를 불러와 표시 (UpdateChecker와 동일 출처)
+  fetch('/version.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(data => {
+      if (!data || !data.version) return;
+      const pill = document.getElementById('version-pill');
+      if (pill) pill.textContent = 'v' + data.version;
+      if (data.releasedAt) {
+        const dateEl = document.getElementById('release-date');
+        if (dateEl) {
+          const isEn =
+            document.documentElement.getAttribute('data-lang') === 'en';
+          // 언어를 바꾸면 i18n-static.js 가 이 두 속성에서 문구를 고른다.
+          dateEl.dataset.ko = data.releasedAt + ' 배포 · ';
+          dateEl.dataset.en = 'Released ' + data.releasedAt + ' · ';
+          dateEl.hidden = false;
+          dateEl.textContent = isEn ? dateEl.dataset.en : dateEl.dataset.ko;
+        }
+      }
+      if (data.downloadUrl) {
+        const link = document.getElementById('download-link');
+        if (link) link.href = data.downloadUrl;
+        const name = document.getElementById('dmg-name');
+        if (name) name.textContent = data.downloadUrl.split('/').pop();
+      }
+      const checksum = data.checksum && data.checksum.value;
+      if (checksum) {
+        const block = document.getElementById('checksum-block');
+        if (block) {
+          block.hidden = false;
+          const value = document.getElementById('checksum-value');
+          if (value) {
+            value.textContent =
+              (data.checksum.algorithm || 'SHA-256') + ' ' + checksum;
+          }
+          const copy = document.getElementById('checksum-copy');
+          if (copy) {
+            const copiedLabel = () =>
+              document.documentElement.getAttribute('data-lang') === 'en'
+                ? 'Copied'
+                : '복사됨';
+            const copyLabel = () =>
+              document.documentElement.getAttribute('data-lang') === 'en'
+                ? 'Copy'
+                : '복사';
+            copy.addEventListener('click', () => {
+              navigator.clipboard.writeText(checksum).then(() => {
+                copy.setAttribute('data-copied', '');
+                copy.textContent = copiedLabel();
+                setTimeout(() => {
+                  copy.removeAttribute('data-copied');
+                  copy.textContent = copyLabel();
+                }, 2000);
+              }).catch(() => {});
+            });
+          }
+        }
+      }
+    })
+    .catch(() => {});
+</script>
+<script>
+  // brew 명령어 복사 버튼 — 클릭 시 code 텍스트를 클립보드로, 2초간 체크 표시
+  (() => {
+    const buttons = Array.from(document.querySelectorAll('.cmd-copy'));
+    if (buttons.length === 0) return;
+    const isEn = () =>
+      document.documentElement.getAttribute('data-lang') === 'en';
+    const label = (copied) =>
+      copied ? (isEn() ? 'Copied' : '복사됨') : (isEn() ? 'Copy command' : '명령어 복사');
+    let revertTimer = null;
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const code = btn.closest('.cmd-row').querySelector('code');
+        const cmd = code ? code.textContent.trim() : '';
+        if (!cmd) return;
+        navigator.clipboard.writeText(cmd).then(() => {
+          buttons.forEach((b) => b.removeAttribute('data-copied'));
+          btn.setAttribute('data-copied', '');
+          btn.setAttribute('aria-label', label(true));
+          clearTimeout(revertTimer);
+          revertTimer = setTimeout(() => {
+            btn.removeAttribute('data-copied');
+            btn.setAttribute('aria-label', label(false));
+          }, 2000);
+        }).catch(() => {});
+      });
+    });
+    // 언어 토글 뒤 aria-label 재적용 (i18n-static가 data-lang을 바꾼 직후)
+    document.addEventListener('click', (e) => {
+      if (!(e.target instanceof Element)) return;
+      if (!e.target.closest('[data-lang-toggle]')) return;
+      setTimeout(() => {
+        buttons.forEach((b) =>
+          b.setAttribute('aria-label', label(b.hasAttribute('data-copied'))));
+      }, 0);
+    });
+  })();
+</script>
+<script src="/assets/theme-static.js" defer></script>
+<script src="/assets/i18n-static.js" defer></script>
+</body>
+</html>

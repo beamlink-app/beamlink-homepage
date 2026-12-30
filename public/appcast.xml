@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>BeamLink</title>
+        <item>
+            <title>0.12.0-beta.75</title>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>0.12.0-beta.75</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description>BeamLink를 업데이트한 뒤 터미널의 전체 화면 프로그램에서 스크롤이 되지 않거나 화면이 비던 문제를 고쳤습니다. 이 버전으로 올릴 때는 한 번 더 생길 수 있으며, 그 프로그램을 다시 열면 됩니다. 다음 업데이트부터는 그대로 이어집니다.</description>
+            <enclosure url="https://getbeamlink.com/download/BeamLink-0.12.0-beta.75.dmg" sparkle:edSignature="oDfIEcl/Zzo0m4D0LVkQj2/AFwfIsmZ1ZeXOvmiH4WSlS/Bwsr5k12o4De+UBeiYeCnUc0iUu3jZpob7ntJvAA==" length="28260072" type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>

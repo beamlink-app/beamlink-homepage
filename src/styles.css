@@ -1,0 +1,468 @@
+/*
+ * 홈의 구역 배치만 둔다. 색·글꼴·버튼·메뉴·푸터는 public/assets/site.css 에 있다.
+ */
+
+section {
+  padding: 96px 0;
+}
+
+section + section {
+  border-top: 1px solid var(--border-default);
+}
+
+.section-head {
+  max-width: 640px;
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 30px;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.section-lead {
+  margin-top: 12px;
+  color: var(--text-secondary);
+  font-size: 17px;
+}
+
+.section-note {
+  margin-top: 32px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ---------- 화면 사진 ---------- */
+
+.shot {
+  width: 100%;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+}
+
+.shot-phone {
+  border-radius: 20px;
+}
+
+/* 녹화는 스크린샷과 같은 자리에 겹치고, 실제로 재생될 때만 보인다. */
+.film-media {
+  position: relative;
+}
+
+.film-media video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  height: 100%;
+  visibility: hidden;
+}
+
+.film-media video[data-on] {
+  visibility: visible;
+}
+
+.film-toggle {
+  min-height: 32px;
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.film-toggle:hover {
+  color: var(--text-primary);
+}
+
+/* 가로 화면(1.6)과 폰 화면(0.45)의 높이가 같아지는 비율 */
+.pair,
+.figures {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 0.45fr);
+  gap: 20px;
+}
+
+figcaption {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ---------- 첫 화면 ---------- */
+
+.hero {
+  padding-top: 88px;
+}
+
+.hero-title {
+  max-width: 760px;
+  font-size: 52px;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+}
+
+.hero-lead {
+  max-width: 580px;
+  margin-top: 20px;
+  color: var(--text-secondary);
+  font-size: 18px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+/* 배지 높이의 1/4(10px) 이상을 비워 둔다. 위 gap 이 그 여백이다. */
+.store-badge img {
+  width: auto;
+  height: 40px;
+}
+
+.hero-req {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.pair {
+  margin-top: 64px;
+}
+
+.pair figcaption {
+  grid-column: 1 / -1;
+}
+
+/* ---------- 기능 목록 ---------- */
+
+.points {
+  display: grid;
+  gap: 32px 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.points-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.points-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.point h3,
+.steps h3,
+.figure h3 {
+  color: var(--text-primary);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.point p,
+.steps p,
+.figure p {
+  margin-top: 4px;
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 72px;
+  align-items: center;
+}
+
+.browser-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.browser-grid .section-head {
+  margin-bottom: 0;
+}
+
+.figures {
+  margin: 20px 0 64px;
+}
+
+.figure figcaption {
+  margin-top: 14px;
+}
+
+/* ---------- 설치 ---------- */
+
+.install-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 64px;
+}
+
+.steps {
+  display: grid;
+  align-content: start;
+  gap: 28px;
+  padding: 0;
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps li {
+  position: relative;
+  padding-left: 32px;
+  counter-increment: step;
+}
+
+.steps li::before {
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+  content: counter(step);
+  font-variant-numeric: tabular-nums;
+}
+
+.term {
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+}
+
+.term-tabs {
+  display: flex;
+  gap: 20px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.term-tab {
+  margin-bottom: -1px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.term-tab:hover,
+.term-tab[aria-selected="true"] {
+  color: var(--text-primary);
+}
+
+.term-tab[aria-selected="true"] {
+  border-bottom-color: var(--text-primary);
+}
+
+.term-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 124px;
+  padding: 18px 12px 18px 20px;
+}
+
+.term-code {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.term-code-plain {
+  white-space: pre-wrap;
+}
+
+.term-prompt {
+  color: var(--text-muted);
+  user-select: none;
+}
+
+.term-copy {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.term-copy:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.install .section-note {
+  margin-top: 16px;
+}
+
+/* ---------- 오픈소스 (저장소 공개 뒤) ---------- */
+
+.updates-title {
+  margin: 40px 0 8px;
+  font-size: 16px;
+}
+
+.updates {
+  padding: 0;
+  list-style: none;
+}
+
+.updates li {
+  display: grid;
+  grid-template-columns: 56px 220px minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+.updates strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* ---------- 자주 묻는 질문 ---------- */
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 56px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border-default);
+}
+
+.faq-item:first-child {
+  border-top: 1px solid var(--border-default);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  font-weight: 500;
+  list-style: none;
+  cursor: pointer;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary svg {
+  flex: none;
+  color: var(--text-muted);
+  transition: transform 0.15s;
+}
+
+.faq-item[open] summary svg {
+  transform: rotate(45deg);
+}
+
+.faq-item p {
+  padding: 0 34px 20px 0;
+  color: var(--text-secondary);
+}
+
+/* ---------- 작은 화면 ---------- */
+
+@media (max-width: 1000px) {
+  .features-grid {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+  }
+
+  .browser-grid,
+  .install-grid,
+  .faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .points-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  section {
+    padding: 64px 0;
+  }
+
+  .hero {
+    padding-top: 48px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-lead,
+  .section-lead {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .section-head {
+    margin-bottom: 32px;
+  }
+
+  .pair {
+    gap: 10px;
+    margin-top: 40px;
+  }
+
+  .pair .shot {
+    border-radius: 8px;
+  }
+
+  .features-grid,
+  .figures {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .features-grid > .film-phone,
+  .figures .shot-phone {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .figures {
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+
+  .updates li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+@media (max-width: 520px) {
+  .points-2,
+  .points-3 {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

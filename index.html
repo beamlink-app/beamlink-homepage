@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BeamLink — 폰에서 Mac 화면을 보고 제어하는 무료 원격 데스크톱</title>
+    <meta
+      name="description"
+      content="QR을 한 번 스캔하면 Android 폰에서 Mac 화면을 보고 터치와 키보드로 제어합니다. 계정과 클라우드 없이 기기끼리 직접 연결됩니다. Mac·Android 모두 무료."
+    />
+    <link rel="canonical" href="https://getbeamlink.com/" />
+    <meta name="naver-site-verification" content="ea26f2780b0ef78751b76236b44686fed11962f6" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BeamLink" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:url" content="https://getbeamlink.com/" />
+    <meta property="og:title" content="BeamLink — 폰에서 Mac 화면을 보고 제어하세요" />
+    <meta
+      property="og:description"
+      content="계정과 클라우드 없이 Android 폰과 Mac을 직접 연결하는 무료 원격 데스크톱."
+    />
+    <meta property="og:image" content="https://getbeamlink.com/assets/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mac 화면과, 그 화면을 보고 있는 Android 폰의 BeamLink 앱" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="BeamLink — 폰에서 Mac 화면을 보고 제어하세요" />
+    <meta
+      name="twitter:description"
+      content="계정과 클라우드 없이 Android 폰과 Mac을 직접 연결하는 무료 원격 데스크톱."
+    />
+    <meta name="twitter:image" content="https://getbeamlink.com/assets/og.jpg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preload" href="/fonts/WantedSans-Site.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var theme = null;
+        var lang = null;
+        try {
+          theme = localStorage.getItem("beamlink-theme");
+          lang = localStorage.getItem("beamlink-lang");
+        } catch (e) {}
+        if (theme === "light" || theme === "dark") {
+          root.setAttribute("data-theme", theme);
+        }
+        if (lang !== "ko" && lang !== "en") {
+          lang = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+        }
+        root.lang = lang;
+        root.setAttribute("data-lang", lang);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

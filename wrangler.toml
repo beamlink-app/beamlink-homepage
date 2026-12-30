@@ -1,0 +1,24 @@
+# Cloudflare Workers configuration for the BeamLink static site.
+#
+# Deployed via `wrangler deploy` using Workers Static Assets: dist/ is served
+# directly from the edge, no separate Pages project needed.
+#
+# The /download/* DMG serving is done by a separate Worker (scripts/deploy.sh
+# builds its own wrangler config at deploy time), not by this Worker.
+
+name = "beamlink-homepage"
+main = "workers/site/site-worker.ts"
+compatibility_date = "2025-01-01"
+
+# Serve the built static site as Workers Assets.
+#
+# not_found_handling = "404-page": unknown paths return dist/404.html with a real
+# 404 status. This site is multi-page static HTML (Assets already auto-resolves
+# /download -> download.html), so the previous "single-page-application" fallback
+# only produced soft 404s — every typo URL returned the homepage with HTTP 200,
+# which search engines index as duplicate content.
+#
+# run_worker_first: only the films go through workers/site/site-worker.ts, which
+# answers Range requests with 206. Static assets ignore Range, and Safari does
+# not play video from a server that does. Everything else is served as before.
+assets = { directory = "./dist", not_found_handling = "404-page", binding = "ASSETS", run_worker_first = ["/assets/film/*"] }

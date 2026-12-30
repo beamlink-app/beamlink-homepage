@@ -1,0 +1,28 @@
+// BeamLink push relay: phones register an FCM token, Macs send sealed agent
+// alerts. Secrets (never in this file):
+//   npx wrangler secret put FCM_SERVICE_ACCOUNT -c workers/push/wrangler.jsonc
+//   npx wrangler secret put HANDLE_KEY -c workers/push/wrangler.jsonc
+{
+  "name": "beamlink-push",
+  "main": "push-worker.ts",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "getbeamlink.com/push/*", "zone_name": "getbeamlink.com" }
+  ],
+  "ratelimits": [
+    // Per client IP: new phones / token refreshes.
+    {
+      "name": "REGISTER_LIMITER",
+      "namespace_id": "4101",
+      "simple": { "limit": 20, "period": 60 }
+    },
+    // Per handle: one phone's alerts.
+    {
+      "name": "SEND_LIMITER",
+      "namespace_id": "4102",
+      "simple": { "limit": 30, "period": 60 }
+    }
+  ],
+  "observability": { "enabled": true, "head_sampling_rate": 1 }
+}
