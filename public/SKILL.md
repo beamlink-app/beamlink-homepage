@@ -78,7 +78,7 @@ sleep 3
 1 when BeamLink is not running or the listener is off. Example:
 
 ```text
-BeamLink: 0.12.0-beta.52
+BeamLink: <version>
 App: running (pid 1830)
 Listener: on (UDP 8484)
 Name: Studio Mac

@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 4177",
-    "build": "vite build && bun run scripts/prerender.ts",
+    "build": "bun run sync-updates && vite build && bun run scripts/prerender.ts",
     "lint": "biome check .",
-    "check": "bun run lint && bun test && bun run typecheck && bun run build",
+    "sync-updates": "bun run scripts/sync-updates.ts",
+    "check": "bun run sync-updates && bun run lint && bun test && bun run typecheck && bun run build",
     "preview": "vite preview --host 0.0.0.0 --port 4187",
     "sync-pages": "bun run scripts/sync-pages.ts",
     "qa:homepage": "bun run scripts/qa-homepage.ts",

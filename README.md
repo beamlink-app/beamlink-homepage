@@ -42,6 +42,10 @@ After changing the menu or the footer, copy it into the separate pages:
 bun run sync-pages
 ```
 
+Never write a version number into a page. The build fills in the download page
+from `public/version.json` and the recent updates on the home page from the
+changelog, so they are right without JavaScript too.
+
 ## Design rules
 
 - One neutral background. Blue is only for text links and focus.

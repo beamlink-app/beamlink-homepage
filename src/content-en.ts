@@ -11,6 +11,7 @@ import {
   collectText,
   ko,
 } from "./content";
+import recentUpdates from "./updates.json";
 
 export const designDirectionEn =
   "A free remote desktop for seeing and controlling your Mac from an Android phone. Devices connect directly, with no account and no cloud.";
@@ -236,18 +237,7 @@ export const en: SiteContent = {
     license: ko.openSource.license,
     viewLabel: "View on GitHub",
     updatesTitle: "Recent updates",
-    updates: [
-      {
-        date: "12.30",
-        version: "Mac 0.12.0-beta.75",
-        text: "Full-screen programs keep their scrolling and screen after an update",
-      },
-      {
-        date: "12.30",
-        version: "Android 0.12.0-beta.37",
-        text: "Fixes for large images in the terminal and an empty project list after reopening",
-      },
-    ],
+    updates: recentUpdates.en,
   },
   faq: {
     title: "Frequently asked questions",

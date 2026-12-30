@@ -8,6 +8,12 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { SOURCE_PUBLIC, ko } from "../src/content";
 import { renderAppHtml } from "../src/render";
+import {
+  type Release,
+  fillDownloadPage,
+  fillSitemap,
+  newestDate,
+} from "./release-info";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const indexPath = join(here, "..", "dist", "index.html");
@@ -29,6 +35,33 @@ if (!next.includes("application/ld+json")) {
 }
 writeFileSync(indexPath, next);
 console.log(`prerender: #app에 ${rendered.length}자 + JSON-LD 주입 완료`);
+
+/*
+ * 변경 전 정책 - 다운로드 페이지에 옛 버전과 DMG 링크가 적혀 있고, 브라우저 스크립트가 version.json 을 읽어 바꿨다.
+ * 변경 후 정책 - 빌드할 때 version.json 값을 HTML 에 채운다. sitemap 날짜도 최신 배포일로 맞춘다.
+ * 변경 이유 - 스크립트를 돌리지 않는 검색 엔진과 브라우저에 옛 버전이 보이고 옛 DMG 가 받아졌다.
+ * 영향 범위 - dist/download.html, dist/sitemap.xml. 채울 자리가 없으면 빌드가 실패한다.
+ */
+const dist = join(here, "..", "dist");
+const fill = (name: string, change: (text: string) => string) =>
+  writeFileSync(
+    join(dist, name),
+    change(readFileSync(join(dist, name), "utf8")),
+  );
+const release: Release = JSON.parse(
+  readFileSync(join(dist, "version.json"), "utf8"),
+);
+const changelogDate = newestDate(
+  readFileSync(join(dist, "changelog.html"), "utf8"),
+);
+fill("download.html", (html) => fillDownloadPage(html, release));
+fill("sitemap.xml", (xml) =>
+  fillSitemap(
+    xml,
+    changelogDate > release.releasedAt ? changelogDate : release.releasedAt,
+  ),
+);
+console.log(`prerender: 다운로드 페이지 v${release.version}`);
 
 function buildJsonLd(): string {
   const faqLd = {

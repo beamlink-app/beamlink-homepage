@@ -1,0 +1,26 @@
+{
+  "ko": [
+    {
+      "date": "12.30",
+      "version": "Mac 0.12.0-beta.75",
+      "text": "업데이트 뒤 전체 화면 프로그램을 스크롤하면 프로그램 안이 아니라 터미널 기록이 움직이던 문제를 고쳤습니다."
+    },
+    {
+      "date": "12.30",
+      "version": "Android 0.12.0-beta.37",
+      "text": "터미널에서 큰 이미지가 빠져 보이거나 스크롤해야 나타나던 문제를 고쳤습니다."
+    }
+  ],
+  "en": [
+    {
+      "date": "12.30",
+      "version": "Mac 0.12.0-beta.75",
+      "text": "Fixed scrolling in full-screen terminal programs after an update: it moved the terminal history instead of the program."
+    },
+    {
+      "date": "12.30",
+      "version": "Android 0.12.0-beta.37",
+      "text": "Fixed large images in the terminal going missing or showing up only after scrolling."
+    }
+  ]
+}

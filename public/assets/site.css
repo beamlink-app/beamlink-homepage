@@ -819,6 +819,11 @@ td {
 }
 
 @media (max-width: 520px) {
+  /* GitHub 링크까지 두면 로고 자리가 모자란다. 홈의 오픈소스 구역에 같은 링크가 있다. */
+  .topbar-actions a.icon-btn {
+    display: none;
+  }
+
   :root {
     --gutter: 20px;
   }

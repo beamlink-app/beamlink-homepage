@@ -3,6 +3,9 @@
  * 이미지는 모두 실제 앱으로 찍은 화면이다. 그린 목업과 효과를 넣은 영상은 쓰지 않는다.
  */
 
+/** scripts/sync-updates.ts 가 변경 내역에서 만든다. 손으로 고치지 않는다. */
+import recentUpdates from "./updates.json";
+
 export interface Link {
   label: string;
   href: string;
@@ -369,18 +372,7 @@ export const ko: SiteContent = {
     license: "Apache-2.0",
     viewLabel: "GitHub에서 보기",
     updatesTitle: "최근 업데이트",
-    updates: [
-      {
-        date: "12.30",
-        version: "Mac 0.12.0-beta.75",
-        text: "업데이트 뒤에도 전체 화면 프로그램의 스크롤과 화면 유지",
-      },
-      {
-        date: "12.30",
-        version: "Android 0.12.0-beta.37",
-        text: "터미널의 큰 이미지 표시와 다시 열 때 프로젝트 목록 문제 수정",
-      },
-    ],
+    updates: recentUpdates.ko,
   },
   faq: {
     title: "자주 묻는 질문",
@@ -463,13 +455,13 @@ export const ko: SiteContent = {
   },
 };
 
-/** 문자열 값을 모두 모은다(금지 표현·언어 검사용). 링크 주소·이미지 경로·id 는 뺀다. */
+/** 문자열 값을 모두 모은다(금지 표현·언어 검사용). 링크 주소·이미지 경로·id 와 변경 내역에서 온 updates 는 뺀다. */
 export function collectText(value: unknown): string[] {
   if (typeof value === "string") return [value];
   if (Array.isArray(value)) return value.flatMap(collectText);
   if (value && typeof value === "object") {
     return Object.entries(value).flatMap(([key, v]) =>
-      ["href", "image", "dark", "film", "badge", "id"].includes(key)
+      ["href", "image", "dark", "film", "badge", "id", "updates"].includes(key)
         ? []
         : collectText(v),
     );
