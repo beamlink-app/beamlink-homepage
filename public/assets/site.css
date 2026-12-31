@@ -400,23 +400,14 @@ pre {
   }
 }
 
-/* 스크린샷은 지금 테마의 것만 보인다. */
-.only-dark,
-:root[data-theme="dark"] .only-light {
+/* 스크린샷은 다크가 기본이다. 라이트 테마를 직접 골랐을 때만 라이트를 보인다. */
+.only-light,
+:root[data-theme="light"] .only-dark {
   display: none;
 }
 
-:root[data-theme="dark"] .only-dark {
+:root[data-theme="light"] .only-light {
   display: block;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) .only-light {
-    display: none;
-  }
-  :root:not([data-theme]) .only-dark {
-    display: block;
-  }
 }
 
 .nav-toggle {

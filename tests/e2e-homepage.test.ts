@@ -34,22 +34,15 @@ describe("homepage e2e", () => {
     expect(tokens(system)).toBe(tokens(chosen));
   });
 
-  test("only the captures of the current theme are shown", () => {
-    // 기본은 라이트, 고른 다크와 시스템 다크는 다크 화면만 보인다.
-    expect(site).toMatch(
-      /\.only-dark,\n:root\[data-theme="dark"\] \.only-light \{\n {2}display: none;/,
-    );
-    for (const [cls, display] of [
-      ["only-light", "none"],
-      ["only-dark", "block"],
-    ]) {
-      expect(site).toContain(
-        `:root:not([data-theme]) .${cls} {\n    display: ${display};`,
-      );
-    }
+  test("captures are dark unless the light theme is chosen", () => {
     expect(site).toContain(
-      ':root[data-theme="dark"] .only-dark {\n  display: block;',
+      '.only-light,\n:root[data-theme="light"] .only-dark {\n  display: none;',
     );
+    expect(site).toContain(
+      ':root[data-theme="light"] .only-light {\n  display: block;',
+    );
+    // 시스템 설정은 스크린샷을 바꾸지 않는다.
+    expect(site).not.toMatch(/:root:not\(\[data-theme\]\) \.only-/);
   });
 
   test("semantic tokens are defined once in the shared stylesheet", () => {

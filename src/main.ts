@@ -30,6 +30,16 @@ function currentTheme(): "light" | "dark" {
     : "light";
 }
 
+/*
+ * 변경 전 정책: 스크린샷과 녹화가 페이지 테마를 따랐다(고른 테마가 없으면 시스템 설정).
+ * 변경 후 정책: 다크가 기본이고, 라이트 테마를 직접 골랐을 때만 라이트를 보인다.
+ * 변경 이유: 처음 온 방문자에게 앱의 다크 화면을 먼저 보여 준다.
+ * 영향 범위: 테마를 고르지 않은 시스템 라이트 방문자. site.css 의 only-light·only-dark 와 같은 규칙이다.
+ */
+function shotTheme(): "light" | "dark" {
+  return root.getAttribute("data-theme") === "light" ? "light" : "dark";
+}
+
 function syncThemeButton(): void {
   document
     .querySelector("[data-theme-toggle]")
@@ -49,7 +59,7 @@ function render(): void {
   if (!app) return;
   app.innerHTML = renderAppHtml(getLocale());
   syncThemeButton();
-  initFilms(currentTheme);
+  initFilms(shotTheme);
 }
 
 function installTabs(): HTMLButtonElement[] {
@@ -111,7 +121,7 @@ document.addEventListener("click", (e) => {
 
   const filmToggle = target.closest("[data-film-toggle]");
   if (filmToggle) {
-    toggleFilm(filmToggle, currentTheme());
+    toggleFilm(filmToggle, shotTheme());
     return;
   }
 
@@ -160,13 +170,10 @@ if (app && (app.childElementCount === 0 || getLocale() === "en")) {
   }
 } else {
   syncThemeButton();
-  initFilms(currentTheme);
+  initFilms(shotTheme);
 }
 
-// 테마를 직접 고르지 않았으면 시스템 설정이 바뀔 때 영상도 따라 바꾼다.
+// 테마를 직접 고르지 않았으면 시스템 설정이 바뀔 때 테마 단추 상태도 맞춘다.
 window
   .matchMedia("(prefers-color-scheme: dark)")
-  .addEventListener("change", () => {
-    syncThemeButton();
-    syncFilms(currentTheme());
-  });
+  .addEventListener("change", syncThemeButton);

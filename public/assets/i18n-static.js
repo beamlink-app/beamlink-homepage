@@ -238,7 +238,7 @@
         h2_3: "3. 라이선스",
         p3: "BeamLink의 소스 코드는 Apache License 2.0으로 공개되어 있습니다. 그 조건을 지키면 누구나 상업적 용도를 포함해 사용, 복제, 수정, 배포할 수 있습니다.",
         li3_1:
-          '소스 코드와 라이선스 전문은 <a href="https://github.com/beamlink-app" target="_blank" rel="noopener">GitHub</a>에 있습니다.',
+          '소스 코드와 라이선스 전문은 <a href="https://github.com/beamlink-app/beamlink" target="_blank" rel="noopener">GitHub</a>에 있습니다.',
         li3_2:
           "소스 코드에 관해 이 약관과 Apache License 2.0이 다르면 Apache License 2.0을 따릅니다.",
         li3_3:
@@ -281,7 +281,7 @@
         h2_3: "3. License",
         p3: "The BeamLink source code is available under the Apache License 2.0. Under its conditions, anyone may use, copy, modify, and distribute it, including for commercial purposes.",
         li3_1:
-          'The source code and the full license text are on <a href="https://github.com/beamlink-app" target="_blank" rel="noopener">GitHub</a>.',
+          'The source code and the full license text are on <a href="https://github.com/beamlink-app/beamlink" target="_blank" rel="noopener">GitHub</a>.',
         li3_2:
           "Where these Terms and the Apache License 2.0 differ about the source code, the Apache License 2.0 applies.",
         li3_3:

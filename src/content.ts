@@ -108,10 +108,11 @@ export interface SiteContent {
 }
 
 /**
- * 공개 저장소가 모인 GitHub 조직 주소(Mac 앱, Android 앱, 홈페이지).
+ * 대표 공개 저장소(Mac 앱) 주소. 메뉴의 GitHub 단추와 오픈소스 구역이 함께 쓴다.
  * 비우면(null) 오픈소스 구역·라이선스 문구·GitHub 링크가 모두 나오지 않는다.
  */
-export const REPO_URL: string | null = "https://github.com/beamlink-app";
+export const REPO_URL: string | null =
+  "https://github.com/beamlink-app/beamlink";
 
 /** 저장소가 공개됐는지. 오픈소스 관련 문구는 모두 이 값으로 켜고 끈다. */
 export const SOURCE_PUBLIC: boolean = Boolean(REPO_URL);
@@ -366,7 +367,7 @@ export const ko: SiteContent = {
   openSource: {
     title: "오픈소스",
     lead: "Mac 앱, Android 앱, 이 홈페이지의 소스 코드를 Apache-2.0 라이선스로 공개합니다.",
-    repoName: "beamlink-app",
+    repoName: "beamlink",
     license: "Apache-2.0",
     viewLabel: "GitHub에서 보기",
     updatesTitle: "최근 업데이트",

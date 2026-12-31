@@ -124,8 +124,9 @@ describe("site content", () => {
     );
   });
 
-  test("repository link points at the public GitHub organization", () => {
-    expect(REPO_URL).toBe("https://github.com/beamlink-app");
+  test("repository link points at the main public repository", () => {
+    expect(REPO_URL).toBe("https://github.com/beamlink-app/beamlink");
+    expect(REPO_URL).toEndWith(`/${ko.openSource.repoName}`);
     expect(ko.openSource.license).toBe("Apache-2.0");
   });
 

@@ -11,7 +11,7 @@ import {
   renderTopbar,
 } from "./layout";
 
-/** 라이트·다크 화면을 함께 넣고 CSS가 지금 테마의 것만 보인다. 숨은 쪽은 lazy 라 내려받지 않는다. */
+/** 라이트·다크 화면을 함께 넣고 CSS가 하나만 보인다(기본 다크). 숨은 쪽은 lazy 라 내려받지 않는다. */
 function img(shot: Shot, cls: string): string {
   const one = (theme: "light" | "dark", src: string) =>
     `<img class="${cls} only-${theme}" src="${esc(src)}" alt="${esc(shot.alt)}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async" />`;

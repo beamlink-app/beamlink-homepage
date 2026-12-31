@@ -54,6 +54,8 @@ changelog, so they are right without JavaScript too.
   drawn or edited. Names, home paths and addresses must not be visible.
 - Every picture comes in light (`name.webp`) and dark (`name-dark.webp`) versions
   of the same scene. Wide pictures are 2240px, phone pictures 720x1600.
+- Pictures and films are dark by default. The light versions show only after the
+  visitor picks the light theme.
 - Films stay in `public/assets/film/`. Safari needs range requests, and the site
   Worker answers them only for that folder.
 
