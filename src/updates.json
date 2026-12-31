@@ -1,9 +1,9 @@
 {
   "ko": [
     {
-      "date": "12.30",
-      "version": "Mac 0.12.0-beta.75",
-      "text": "업데이트 뒤 전체 화면 프로그램을 스크롤하면 프로그램 안이 아니라 터미널 기록이 움직이던 문제를 고쳤습니다."
+      "date": "12.31",
+      "version": "Mac 0.12.0-beta.76",
+      "text": "사이드바에서 git 저장소는 워크트리가 하나뿐이어도 기본 폴더 행과 지금 브랜치를 보여 줍니다."
     },
     {
       "date": "12.30",
@@ -13,9 +13,9 @@
   ],
   "en": [
     {
-      "date": "12.30",
-      "version": "Mac 0.12.0-beta.75",
-      "text": "Fixed scrolling in full-screen terminal programs after an update: it moved the terminal history instead of the program."
+      "date": "12.31",
+      "version": "Mac 0.12.0-beta.76",
+      "text": "The sidebar shows the main folder row and its current branch for every git repository, even with a single worktree."
     },
     {
       "date": "12.30",

@@ -437,6 +437,10 @@
         back: "← BeamLink 홈",
         title: "변경 내역",
         subtitle: "BeamLink 앱과 Mac 호스트의 업데이트를 버전별로 모았습니다.",
+        vm1276l1:
+          "사이드바에서 git 저장소는 워크트리가 하나뿐이어도 기본 폴더 행과 지금 브랜치를 보여 줍니다. 다른 Mac의 프로젝트에도 똑같이 적용됩니다.",
+        vm1276l2:
+          "브라우저로 접속했을 때의 프로젝트 목록도 같은 모양으로 맞췄습니다.",
         vm1275l1:
           "업데이트 뒤 전체 화면 프로그램을 스크롤하면 프로그램 안이 아니라 터미널 기록이 움직이던 문제를 고쳤습니다. 마우스와 키보드 설정도 업데이트 뒤에 그대로 이어집니다.",
         vm1275l2:
@@ -926,6 +930,9 @@
         back: "← BeamLink home",
         title: "Changelog",
         subtitle: "Every update to the BeamLink app and Mac host, by version.",
+        vm1276l1:
+          "The sidebar shows the main folder row and its current branch for every git repository, even with a single worktree. Projects on other Macs work the same way.",
+        vm1276l2: "The project list in the browser now has the same layout.",
         vm1275l1:
           "Fixed scrolling in full-screen terminal programs after an update: it moved the terminal history instead of the program. Mouse and keyboard settings now carry over too.",
         vm1275l2:

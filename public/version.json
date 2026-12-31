@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0-beta.75",
-  "buildNumber": 99,
-  "downloadUrl": "https://getbeamlink.com/download/BeamLink-0.12.0-beta.75.dmg",
-  "releasedAt": "2026-12-30",
-  "releaseNotes": "BeamLink를 업데이트한 뒤 터미널의 전체 화면 프로그램에서 스크롤이 되지 않거나 화면이 비던 문제를 고쳤습니다. 이 버전으로 올릴 때는 한 번 더 생길 수 있으며, 그 프로그램을 다시 열면 됩니다. 다음 업데이트부터는 그대로 이어집니다.",
+  "version": "0.12.0-beta.76",
+  "buildNumber": 100,
+  "downloadUrl": "https://getbeamlink.com/download/BeamLink-0.12.0-beta.76.dmg",
+  "releasedAt": "2026-12-31",
+  "releaseNotes": "사이드바에서 git 저장소는 워크트리가 하나뿐이어도 지금 브랜치를 보여 줍니다. 다른 Mac의 프로젝트와 브라우저 목록에도 똑같이 적용됩니다.",
   "checksum": {
     "algorithm": "SHA-256",
-    "value": "20553094093ec2c6dc2d255be8a698bd03d465815b5d894e63f045ebe10b196c"
+    "value": "d9a5eb0e1b7efe45dd3adc4c9a7f63ac7fff2145f787db2feabb5cfbb63828b8"
   }
 }
