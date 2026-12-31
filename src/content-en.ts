@@ -227,7 +227,6 @@ export const en: SiteContent = {
     ],
     copyLabel: "Copy",
     copiedLabel: "Copied",
-    note: "If you installed from the DMG, the app downloads new versions itself.",
     link: { label: "DMG download and setup guide", href: "/download" },
   },
   openSource: {
@@ -242,11 +241,6 @@ export const en: SiteContent = {
   faq: {
     title: "Frequently asked questions",
     items: [
-      {
-        question: "Can I actually control my Mac from the phone?",
-        answer:
-          "Yes. A tap becomes a click, and drag, scroll and pinch zoom work too. You can type in any language and use special keys such as Esc, Tab and F1–F12. Tap a special key to press it once, or long press to hold it down.",
-      },
       {
         question: "Is it really free?",
         answer: `Yes. The Mac and Android apps are both free, with no payments, ads or sign-up.${SOURCE_PUBLIC ? " The source code is public under the Apache-2.0 license." : ""}`,
@@ -272,19 +266,9 @@ export const en: SiteContent = {
           "If only the display is off, you can wake it from the phone. When the Mac goes to sleep the connection ends, and Wake the Mac works only on the same network. It needs Wake for network access turned on, and Ethernet is most reliable. A Mac that is shut down can't be reached.",
       },
       {
-        question: "Can I use the terminal and coding agents?",
-        answer:
-          "Yes. Open a terminal for each project in the Mac app's workspace and continue on the phone. Sessions run on the Mac, so they keep going when the connection drops.",
-      },
-      {
         question: "What do I check the first time I connect?",
         answer:
           "Scan the QR code on the Mac's screen with your phone. If the Mac asks for approval, check that it is your phone and allow it. When you connect from a browser, check that the 6-digit code is the same on both sides, then approve.",
-      },
-      {
-        question: "Does my screen data leave my devices?",
-        answer:
-          "No. Screen and input travel only over an encrypted connection between your two devices. Agent notifications go through a push service to wake the phone, but their content is encrypted with a key your phone registered.",
       },
       {
         question: "Why does the Mac app ask for permissions?",

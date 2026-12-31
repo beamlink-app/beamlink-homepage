@@ -113,11 +113,12 @@ describe("site content", () => {
     expect(ko.install.steps[2]?.title).toContain("제어");
   });
 
-  test("faq answers control first, free second, terminal later", () => {
+  test("faq starts with the price and does not repeat the sections above it", () => {
     const questions = ko.faq.items.map((f) => f.question);
-    expect(questions[0]).toContain("조작");
-    expect(questions[1]).toContain("무료");
-    expect(questions.findIndex((q) => q.includes("터미널"))).toBeGreaterThan(3);
+    expect(questions[0]).toContain("무료");
+    for (const word of ["조작", "터미널", "외부로"]) {
+      expect(questions.join(" ")).not.toContain(word);
+    }
     expect(ko.faq.items.map((f) => f.answer).join(" ")).toContain(
       "잠자기에 들어가면",
     );

@@ -81,7 +81,7 @@
         eyebrow: "Privacy",
         back: "← BeamLink 홈",
         title: "개인정보처리방침",
-        updated: "최종 업데이트: 2026년 10월 18일",
+        updated: "최종 업데이트: 2026년 12월 31일",
         summaryTitle: "요약:",
         summary:
           "BeamLink는 클라우드 서버 없이 기기 간 직접 연결(P2P)로 동작합니다. 회원가입, 계정, 이메일 수집이 없으며, 화면·입력·파일·클립보드 데이터는 회사 서버를 거치지 않고 사용자의 Mac과 Android 기기 사이에서만 직접 전송됩니다. 예외로, Android 앱에서 에이전트 알림을 허용하면 알림 전달을 위해 암호화된 알림과 푸시 토큰이 BeamLink 알림 중계 서버와 Google FCM을 거칩니다.",
@@ -94,7 +94,7 @@
         li1_4:
           "에이전트 알림(선택): Android 앱에서 알림을 허용하면, 알림을 받는 데 필요한 푸시 토큰(Firebase Cloud Messaging)이 BeamLink 알림 중계 서버로 전송됩니다. 중계 서버는 토큰을 저장하지 않고 암호화한 값만 돌려주며, Mac에는 그 암호화한 값과 알림 암호화 키만 저장됩니다.",
         h2_2: "2. 전송되는 데이터 (기기 간 직접)",
-        p2: "원격 세션 중 아래 데이터가 Mac과 Android 기기 사이에서 직접 전송됩니다. 이 데이터는 BeamLink 서버를 거치지 않으며, 세션 종료 후 어디에도 저장되지 않습니다.",
+        p2: "원격 세션 중 아래 데이터가 Mac과 Android 기기 사이에서 직접 전송됩니다. 이 데이터는 BeamLink 서버를 거치지 않으며, 전송한 파일을 빼면 세션이 끝난 뒤 저장되지 않습니다.",
         th1: "데이터",
         th2: "목적",
         th3: "저장",
@@ -115,35 +115,42 @@
         td53: "수신 기기의 지정된 위치에만",
         p2b: "에이전트 알림(선택): Mac에서 에이전트가 입력을 기다리거나 작업을 마치면, 세션 이름·에이전트 이름·상태가 담긴 알림을 그 폰만 열 수 있게 암호화해 BeamLink 알림 중계 서버(getbeamlink.com)와 Google FCM을 거쳐 폰으로 보냅니다. 중계 서버와 Google은 알림 내용을 볼 수 없고, 중계 서버는 아무것도 저장하지 않습니다. 폰이 꺼져 있으면 FCM이 최대 1시간 보관했다가 전달하거나 버립니다.",
         h2_3: "3. 제3자에게 제공되는 데이터",
-        p3: "BeamLink는 사용자 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다음은 사용자가 해당 기능을 사용할 때만 관여되는 제3자 서비스입니다.",
+        p3: "BeamLink는 사용자 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다음은 앱이 연결하는 외부 서비스입니다. 업데이트 확인을 빼면 해당 기능을 쓸 때만 연결합니다.",
         li3_1:
           '<strong>Google Play</strong> — 앱 업데이트, 그리고 사용자가 "진단 데이터 자동 전송"에 동의한 경우 크래시 보고서. 이는 Google의 정책에 따라 처리됩니다.',
         li3_2:
-          "<strong>Apple notarization</strong> — Mac 앱이 서명되지 않았거나 변조되지 않았음을 확인하는 서비스이며 사용자 데이터를 포함하지 않습니다.",
+          "<strong>Mac 앱 업데이트</strong> — 새 버전을 확인하고 내려받을 때 getbeamlink.com에 접속합니다. 이 사이트는 Cloudflare에서 운영합니다.",
         li3_3:
           "<strong>Google Firebase Cloud Messaging(FCM)</strong> — 에이전트 알림을 허용한 경우 알림을 폰에 전달합니다. 알림 내용은 암호화되어 Google이 볼 수 없으며, 푸시 토큰과 전달 처리는 Google의 정책에 따라 처리됩니다.",
+        li3_4:
+          "<strong>GitHub, Linear</strong> — Mac 앱에서 이슈와 PR 기능을 쓰면 사용자의 계정으로 해당 서비스에 직접 연결합니다.",
+        li3_5:
+          "<strong>AI 사용량 조회</strong> — Mac 앱의 AI 사용량 기능은 설치된 CLI나 사용자가 입력한 API 키로 각 AI 서비스에 직접 사용량을 묻습니다. 한 번 쓰기 시작하면 이후에도 주기적으로 새로 고칩니다.",
+        li3_6:
+          "<strong>Hugging Face</strong> — 음성 입력에 쓰는 음성 인식 모델을 내려받을 때 접속합니다. 음성은 Mac 안에서 글로 바꾸며 밖으로 보내지 않습니다.",
+        li3_7:
+          "<strong>AI 도구</strong> — 에이전트에게 맡기기나 AI 정리를 쓰면 사용자가 설치한 AI 도구(예: Claude Code, Codex)를 Mac에서 실행합니다. 이때 이슈, 코드, 직접 고른 카카오톡 메시지 같은 내용이 그 도구를 거쳐 AI 제공자에게 전달될 수 있습니다.",
         h2_4: "4. 크래시 및 진단 데이터",
         p4: 'BeamLink 앱이 예기치 않게 종료되면, Android 시스템이 표준 크래시 보고서를 생성할 수 있습니다. 이 보고서는 사용자가 Google Play의 "진단 데이터 자동 전송" 설정을 켠 경우에만 Google로 전송되며, BeamLink는 이에 접근하지 않습니다. 보고서에는 기기 모델, OS 버전, 크래시 스택 트레이스가 포함될 수 있으나 개인 식별 정보는 포함되지 않습니다.',
         h2_5: "5. 권한",
         p5: "BeamLink는 기능 수행에 필요한 최소한의 권한만 요청합니다.",
         li5_1:
-          "<strong>macOS</strong> — 화면 기록, 손쉬운 사용(입력 주입), 로컬 네트워크 접근. 모두 기기 내에서만 사용됩니다.",
+          "<strong>macOS</strong> — 화면 기록(화면 보내기), 손쉬운 사용(터치와 키 입력 전달), 로컬 네트워크 접근, 마이크(음성 입력과 노트 받아쓰기를 쓸 때만).",
         li5_2:
-          "<strong>Android</strong> — 로컬 네트워크 접근, 파일 접근(사용자가 파일 전송을 시작한 경우에만), 알림(에이전트 입력 필요·작업 종료 알림).",
+          "<strong>Android</strong> — 로컬 네트워크 접근, 카메라(QR 스캔), 알림(에이전트 입력 필요·작업 종료 알림). 파일은 사용자가 선택 창에서 고른 것만 읽고 씁니다.",
         h2_6: "6. 데이터 보관 및 삭제",
-        p6: 'BeamLink 서버에 저장되는 사용자 데이터는 없습니다(알림 중계 서버도 저장하지 않습니다). 페어링된 기기 정보와 로컬 로그는 각 기기에 저장되며, 앱에서 "신뢰하는 기기" 목록을 비우거나 앱을 삭제하면 즉시 제거됩니다.',
+        p6: "BeamLink 서버에 저장되는 사용자 데이터는 없습니다(알림 중계 서버도 저장하지 않습니다). 페어링된 기기 정보와 로컬 로그는 각 기기에 저장되며, 페어링 정보는 앱의 기기 목록에서 지울 수 있습니다. Android에서는 앱을 삭제하면 앱에 저장된 데이터도 함께 지워집니다. Mac에서는 앱을 삭제해도 설정, 페어링 정보, 터미널 기록, 로그가 남습니다. 직접 지우려면 <code>~/Library/Application Support/BeamLink</code>와 <code>~/Library/Logs/BeamLink</code> 폴더, <code>~/Library/Preferences/com.beamlink.mac.plist</code> 파일을 삭제하세요. Linear 키나 다른 Mac의 접속 정보를 저장했다면 키체인 접근 앱에서 이름에 beamlink가 들어간 항목도 삭제하세요.",
         h2_7: "7. 아동의 개인정보",
         p7: "BeamLink는 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.",
         h2_8: "8. 정책 변경",
-        p8: "본 정책이 변경될 경우, 이 페이지에 업데이트 날짜와 함께 게시합니다. 서버가 없으므로 별도의 알림 메일은 발송되지 않습니다.",
-        contact:
-          "문의: 이 프로젝트는 서버/계정이 없는 P2P 앱입니다. 정책 관련 문의는 help@getbeamlink.com 으로 보내주세요.",
+        p8: "본 정책이 변경될 경우, 이 페이지에 업데이트 날짜와 함께 게시합니다.",
+        contact: "정책 관련 문의는 help@getbeamlink.com 으로 보내주세요.",
       },
       en: {
         eyebrow: "Privacy",
         back: "← BeamLink home",
         title: "Privacy Policy",
-        updated: "Last updated: October 18, 2026",
+        updated: "Last updated: December 31, 2026",
         summaryTitle: "Summary:",
         summary:
           "BeamLink works over direct device-to-device (P2P) connections, with no cloud server. There's no sign-up, account, or email collection, and your screen, input, file, and clipboard data is sent directly between your Mac and Android device — never through a company server. The one exception: if you allow agent alerts in the Android app, encrypted alerts and a push token pass through the BeamLink alert relay and Google FCM to reach your phone.",
@@ -157,7 +164,7 @@
         li1_4:
           "Agent alerts (optional): if you allow notifications in the Android app, the push token needed to receive them (Firebase Cloud Messaging) is sent to the BeamLink alert relay. The relay stores nothing and returns only an encrypted form of the token; your Mac keeps that encrypted form and the alert encryption key.",
         h2_2: "2. Data transferred (directly between devices)",
-        p2: "During a remote session, the following data is sent directly between your Mac and Android device. It never passes through a BeamLink server, and nothing is stored after the session ends.",
+        p2: "During a remote session, the following data is sent directly between your Mac and Android device. It never passes through a BeamLink server, and apart from files you send, none of it is kept after the session ends.",
         th1: "Data",
         th2: "Purpose",
         th3: "Storage",
@@ -178,29 +185,36 @@
         td53: "Only to a chosen location on the receiving device",
         p2b: "Agent alerts (optional): when an agent on your Mac is waiting for input or has finished, an alert with the session name, agent name, and status is encrypted so only your phone can open it, then sent through the BeamLink alert relay (getbeamlink.com) and Google FCM. Neither the relay nor Google can read it, and the relay stores nothing. If your phone is offline, FCM holds the alert for up to one hour, then delivers or drops it.",
         h2_3: "3. Data shared with third parties",
-        p3: "BeamLink never sells or shares your data with third parties. These third-party services are involved only when you use a related feature:",
+        p3: "BeamLink never sells or shares your data with third parties. The apps connect to the outside services below. Except for update checks, they do so only when you use the related feature:",
         li3_1:
           "<strong>Google Play</strong> — app updates and crash reports if you've enabled \"Automatic diagnostic data\" in Play settings. Handled per Google's policies.",
         li3_2:
-          "<strong>Apple notarization</strong> — a service that verifies the Mac app hasn't been tampered with. It contains no user data.",
+          "<strong>Mac app updates</strong> — the Mac app connects to getbeamlink.com to check for and download new versions. The site is hosted on Cloudflare.",
         li3_3:
           "<strong>Google Firebase Cloud Messaging (FCM)</strong> — delivers agent alerts to your phone if you allow them. Alert contents are encrypted so Google cannot read them; the push token and delivery are handled under Google's policies.",
+        li3_4:
+          "<strong>GitHub, Linear</strong> — when you use issues and pull requests in the Mac app, it connects directly to those services with your account.",
+        li3_5:
+          "<strong>AI usage</strong> — the AI usage feature in the Mac app asks each AI service directly, using the CLIs you have installed or API keys you entered. Once you start using it, it keeps refreshing at intervals.",
+        li3_6:
+          "<strong>Hugging Face</strong> — the Mac app downloads the speech recognition model for voice input from here. Your voice is turned into text on the Mac and is not sent anywhere.",
+        li3_7:
+          "<strong>AI tools</strong> — handing work to an agent or using AI drafting runs an AI tool you installed (such as Claude Code or Codex) on your Mac. Content such as issues, code, or KakaoTalk messages you picked may then reach the AI provider through that tool.",
         h2_4: "4. Crash and diagnostic data",
         p4: 'If the BeamLink app stops unexpectedly, the Android system may generate a standard crash report. This is sent to Google only if you have "Automatic diagnostic data" enabled in Google Play settings, and BeamLink has no access to it. The report may include device model, OS version, and a crash stack trace, but no personally identifying information.',
         h2_5: "5. Permissions",
         p5: "BeamLink asks only for the minimum permissions needed to function.",
         li5_1:
-          "<strong>macOS</strong> — Screen Recording, Accessibility (input injection), and local network access. All used only on your device.",
+          "<strong>macOS</strong> — Screen Recording (to send the screen), Accessibility (to apply touches and keys), local network access, and the microphone (only while you use voice input or note transcription).",
         li5_2:
-          "<strong>Android</strong> — local network access, file access (only when you start a file transfer), and notifications (agent input-needed and finished alerts).",
+          "<strong>Android</strong> — local network access, the camera (to scan the QR code), and notifications (agent input-needed and finished alerts). The app reads and writes only the files you choose in the file picker.",
         h2_6: "6. Data retention and deletion",
-        p6: "BeamLink stores no user data on a server (the alert relay stores nothing either). Paired device info and local logs live on each device and are removed immediately when you clear the trusted-devices list in the app or uninstall it.",
+        p6: "BeamLink stores no user data on a server (the alert relay stores nothing either). Paired device info and local logs live on each device, and you can remove pairings from the device list in the app. On Android, uninstalling the app also deletes the data stored in it. On the Mac, settings, pairings, terminal history, and logs remain after you delete the app. To remove them, delete the folders <code>~/Library/Application Support/BeamLink</code> and <code>~/Library/Logs/BeamLink</code> and the file <code>~/Library/Preferences/com.beamlink.mac.plist</code>. If you saved a Linear key or connections to other Macs, also delete the items with beamlink in their name in the Keychain Access app.",
         h2_7: "7. Children's privacy",
         p7: "BeamLink is not directed at children under 13 and does not knowingly collect personal information from them.",
         h2_8: "8. Policy changes",
-        p8: "If this policy changes, we'll post the update on this page with a new date. Since there's no server, we won't send any notification emails.",
-        contact:
-          "Contact: This project is a serverless, account-free P2P app. For policy questions, email help@getbeamlink.com.",
+        p8: "If this policy changes, we'll post the update on this page with a new date.",
+        contact: "For policy questions, email help@getbeamlink.com.",
       },
     },
     terms: {
@@ -208,10 +222,10 @@
         eyebrow: "Terms",
         back: "← BeamLink 홈",
         title: "이용약관",
-        updated: "최종 업데이트: 2026년 9월 3일",
+        updated: "최종 업데이트: 2026년 12월 31일",
         summaryTitle: "요약:",
         summary:
-          "BeamLink는 계정·클라우드 서버가 없는 P2P 원격 제어 앱입니다. 아래 약관은 앱을 다운로드하거나 사용할 때 적용되며, 무단 복제·역공학·남용 행위와 법적 책임의 범위를 정합니다.",
+          "BeamLink는 계정·클라우드 서버가 없는 P2P 원격 제어 앱입니다. 아래 약관은 앱을 다운로드하거나 사용할 때 적용되며, 라이선스와 금지되는 사용, 법적 책임의 범위를 정합니다.",
         h2_1: "1. 약관의 적용",
         p1: "본 이용약관(이하 '약관')은 BeamLink 앱과 관련된 사이트(https://getbeamlink.com)의 사용에 적용됩니다. 앱을 다운로드하거나 실행하는 순간 귀하는 본 약관에 동의한 것으로 간주됩니다.",
         h2_2: "2. 서비스의 성격",
@@ -222,11 +236,11 @@
         li2_3:
           "서비스는 인터넷이 닫힌 로컬 네트워크 또는 Tailscale 같은 중계 네트워크에서 동작할 수 있습니다.",
         h2_3: "3. 라이선스",
-        p3: "BeamLink는 귀하에게 개인적·비상업적 사용을 위한 제한적, 비독점적, 취소 가능한 라이선스를 부여합니다.",
+        p3: "BeamLink의 소스 코드는 Apache License 2.0으로 공개되어 있습니다. 그 조건을 지키면 누구나 상업적 용도를 포함해 사용, 복제, 수정, 배포할 수 있습니다.",
         li3_1:
-          "앱을 복제, 수정, 배포, 판매, 대여, 하위 라이선스 할 수 없습니다.",
+          '소스 코드와 라이선스 전문은 <a href="https://github.com/beamlink-app" target="_blank" rel="noopener">GitHub</a>에 있습니다.',
         li3_2:
-          "리버스 엔지니어링, 디컴파일, 디스어셈블은 관련 법률이 허용하는 범위에서만 가능합니다.",
+          "소스 코드에 관해 이 약관과 Apache License 2.0이 다르면 Apache License 2.0을 따릅니다.",
         li3_3:
           "타사 오픈소스 컴포넌트의 사용은 해당 컴포넌트의 별도 라이선스에 따릅니다.",
         h2_4: "4. 사용자 책임",
@@ -241,7 +255,7 @@
         h2_6: "6. 책임의 제한",
         p6: "법률이 금지하는 범위를 제외하고, 회사는 BeamLink 사용으로 인한 간접적, 부수적, 특별 또는 결과적 손해에 대해 책임을 지지 않습니다.",
         h2_7: "7. 지식재산권",
-        p7: "BeamLink 이름, 로고, 아이콘을 포함한 모든 상표와 지식재산권은 회사에 귀속됩니다.",
+        p7: "BeamLink 이름, 로고, 아이콘에 대한 상표권은 회사에 있으며, 소스 코드 라이선스로 허락되지 않습니다.",
         h2_8: "8. 약관의 변경",
         p8: "본 약관이 변경될 경우, 이 페이지에 업데이트 날짜와 함께 게시합니다. 변경 이후에도 앱을 계속 사용하면 변경된 약관에 동의한 것으로 간주됩니다.",
         h2_9: "9. 문의",
@@ -251,10 +265,10 @@
         eyebrow: "Terms",
         back: "← BeamLink home",
         title: "Terms of Service",
-        updated: "Last updated: September 3, 2026",
+        updated: "Last updated: December 31, 2026",
         summaryTitle: "Summary:",
         summary:
-          "BeamLink is a P2P remote-control app with no account or cloud server. These terms apply when you download or use the app and cover matters such as prohibited misuse, reverse engineering, and the limits of liability.",
+          "BeamLink is a P2P remote-control app with no account or cloud server. These terms apply when you download or use the app and cover the license, prohibited uses, and the limits of liability.",
         h2_1: "1. Application of these terms",
         p1: "These Terms of Service (the 'Terms') apply to the BeamLink app and the related website (https://getbeamlink.com). By downloading or running the app, you agree to be bound by these Terms.",
         h2_2: "2. Nature of the service",
@@ -265,11 +279,11 @@
         li2_3:
           "The service can work on a closed local network or over a relay network such as Tailscale.",
         h2_3: "3. License",
-        p3: "BeamLink grants you a limited, non-exclusive, revocable license for personal, non-commercial use.",
+        p3: "The BeamLink source code is available under the Apache License 2.0. Under its conditions, anyone may use, copy, modify, and distribute it, including for commercial purposes.",
         li3_1:
-          "You may not copy, modify, redistribute, sell, rent, or sublicense the app.",
+          'The source code and the full license text are on <a href="https://github.com/beamlink-app" target="_blank" rel="noopener">GitHub</a>.',
         li3_2:
-          "Reverse engineering, decompilation, and disassembly are permitted only to the extent allowed by law.",
+          "Where these Terms and the Apache License 2.0 differ about the source code, the Apache License 2.0 applies.",
         li3_3:
           "Use of third-party open-source components is governed by their separate licenses.",
         h2_4: "4. User responsibility",
@@ -285,7 +299,7 @@
         h2_6: "6. Limitation of liability",
         p6: "To the extent not prohibited by law, the company is not liable for any indirect, incidental, special, or consequential damages arising from use of BeamLink.",
         h2_7: "7. Intellectual property",
-        p7: "All trademarks and intellectual property, including the BeamLink name, logo, and icons, belong to the company.",
+        p7: "The trademark rights in the BeamLink name, logo, and icons belong to the company and are not granted by the source code license.",
         h2_8: "8. Changes to these terms",
         p8: "If these Terms change, we'll post the update on this page with a new date. Continued use of the app after a change constitutes acceptance of the revised Terms.",
         h2_9: "9. Contact",
@@ -303,7 +317,6 @@
         firstBody:
           "연결 문제의 대부분은 두 기기가 같은 Wi-Fi에 있지 않거나, 공유기가 기기 간 통신을 막는 설정 때문입니다. 아래 1번부터 순서대로 확인해 보세요.",
         h1: "1. 연결이 안 될 때",
-        h1Sub: "위에서부터 순서대로 확인하면 대부분 여기서 해결됩니다.",
         s1_1: "① 같은 Wi-Fi인지 확인",
         s1_1l1: "Mac과 Android가 같은 공유기에 연결되어 있어야 합니다.",
         s1_1l2:
@@ -333,7 +346,7 @@
         h2note:
           "Tailscale을 거치더라도 화면 데이터는 BeamLink 서버가 아닌 두 기기 사이의 암호화된 경로로만 이동합니다.",
         h3: "3. 화면이 느리거나 끊길 때",
-        h3l1: "<strong>성능 모드를 'Fast'로 변경:</strong> Android 앱 설정에서 성능 모드를 Fast(720p60 · 낮은 지연)로 바꾸면 가장 가볍게 동작합니다. Balanced는 대부분의 환경에 권장되는 기본값, Quality(1080p60)는 망이 충분히 빠를 때만 켜세요.",
+        h3l1: "<strong>성능 모드를 'Fast'로 변경:</strong> Android 앱 설정의 성능 모드는 Fast(720p60 · 낮은 지연)가 기본값이고 가장 가볍습니다. 다른 모드로 바꿨다면 Fast로 되돌려 보세요. Quality(1080p60)는 네트워크가 충분히 빠를 때만 켜세요.",
         h3l2: "<strong>5GHz Wi-Fi 사용:</strong> 2.4GHz보다 혼잡이 적어 지연이 안정적입니다. 공유기와 두 기기가 가까울수록 좋습니다.",
         h3l3: "<strong>화면 위 숫자 확인:</strong> 연결 중 화면에 표시되는 지연 시간(ms)이 튀는 구간이 보이면 네트워크 품질 문제입니다. 숫자가 안정적인데 느리다면 Mac 측 부하를 의심해 보세요.",
         h3l4: "<strong>적응형 화질:</strong> 네트워크가 흔들리면 BeamLink가 화질을 스스로 낮췄다가 회복합니다. 일시적인 화질 저하는 정상 동작입니다.",
@@ -351,7 +364,7 @@
         h6l2: "<strong>Wi-Fi 신호 확인:</strong> 공유기에서 멀어지면 세션이 끊길 수 있습니다. 끊기면 앱이 자동으로 다시 연결을 시도하고, 저장된 기기는 주소가 바뀌어도 다시 찾아 연결합니다.",
         h6l3: "<strong>네트워크 전환 직후:</strong> Wi-Fi를 바꾸거나 VPN을 켜고 끈 직후에는 한 번 수동으로 재연결해 주세요.",
         contact:
-          '그래도 해결되지 않으면: 앱의 진단(Diag) 화면에서 연결 상태와 지연 시간을 확인할 수 있습니다. 화면에 보이는 정보와 함께 <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a> 으로 문의해 주세요.',
+          '그래도 해결되지 않으면: 앱의 진단 화면에서 연결 상태와 지연 시간을 확인할 수 있습니다. 화면에 보이는 정보와 함께 <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a> 으로 문의해 주세요.',
         contactLogs:
           "빠른 해결을 위해 Mac 앱 로그를 함께 보내주시면 좋아요. Finder에서 <code>~/Library/Logs/BeamLink/app.log</code> 를 첨부해 주세요. 앱이 강제 종료됐다면 <code>~/Library/Logs/DiagnosticReports</code> 의 <code>BeamLinkApp-*.ips</code> 파일도 같이 보내주세요.",
       },
@@ -365,7 +378,6 @@
         firstBody:
           "Most connection problems come from the two devices not being on the same Wi-Fi, or a router setting that blocks device-to-device traffic. Work through the steps below in order, starting at 1.",
         h1: "1. Can't connect",
-        h1Sub: "Working from the top usually solves most issues here.",
         s1_1: "① Check that both devices are on the same Wi-Fi",
         s1_1l1: "Your Mac and Android must be connected to the same router.",
         s1_1l2:
@@ -384,7 +396,7 @@
           "Allow BeamLink under <strong>System Settings → Network → Firewall</strong>. The phone connection uses UDP port 8484.",
         s1_4: "④ Still stuck? Connect manually",
         s1_4l1:
-          "Some networks block device auto-discovery (mDNS) entirely. Enter your Mac's IP address in the Android app's 'Direct input' to connect without discovery.",
+          "Some networks block device auto-discovery (mDNS) entirely. Enter your Mac's IP address in the Android app's 'Manual Entry' to connect without discovery.",
         s1_4l2:
           "Find your Mac's IP under <strong>System Settings → Wi-Fi → your network → Details</strong>.",
         h2: "2. Company, school, or public networks — and connecting from outside",
@@ -396,7 +408,7 @@
         h2note:
           "Even over Tailscale, screen data travels only through an encrypted path between your two devices — never through a BeamLink server.",
         h3: "3. Screen is slow or stutters",
-        h3l1: "<strong>Switch performance mode to 'Fast':</strong> Fast (720p60 · low latency) in the Android app settings runs lightest. Balanced is the recommended default for most environments; Quality (1080p60) only when your network is fast enough.",
+        h3l1: "<strong>Switch performance mode to 'Fast':</strong> Fast (720p60 · low latency) is the default performance mode in the Android app settings and runs lightest. If you changed the mode, go back to Fast. Use Quality (1080p60) only when your network is fast enough.",
         h3l2: "<strong>Use 5GHz Wi-Fi:</strong> Less congestion than 2.4GHz, so latency stays stable. Closer to the router is better for both devices.",
         h3l3: "<strong>Watch the number on screen:</strong> If the latency (ms) shown during a session spikes, that's a network-quality issue. If the number is stable but it still feels slow, suspect the Mac's load.",
         h3l4: "<strong>Adaptive quality:</strong> When the network wavers, BeamLink lowers quality on its own, then recovers. A temporary drop in quality is normal behavior.",
@@ -908,8 +920,6 @@
         v11l3: "설정 화면 통합, 숫자 표시 포맷 오류 수정.",
         v11l4: "앱 한국어/영어 다국어 지원 (시스템 언어를 따라갑니다).",
         v9l1: "첫 공개 베타 — QR 페어링으로 Mac 화면을 폰에서 보고 제어합니다.",
-        older:
-          '이전 버전의 변경 내역이 궁금하다면 <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a>로 문의해 주세요.',
       },
       en: {
         eyebrow: "What's new",
@@ -1403,8 +1413,6 @@
         v11l4:
           "Korean/English localization in the app (follows the system language).",
         v9l1: "First public beta — pair with a QR code and see and control your Mac from your phone.",
-        older:
-          'Curious about earlier releases? Write to <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a>.',
       },
     },
   };

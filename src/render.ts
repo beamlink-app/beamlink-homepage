@@ -156,7 +156,7 @@ function renderInstall(c: SiteContent, s: UiStrings): string {
           <div class="term-tabs" role="tablist" aria-label="${esc(s.installTabsAria)}">${tabs}</div>
           ${panels}
         </div>
-        <p class="section-note">${esc(ins.note)} ${a(ins.link, "text-link")}</p>
+        <p class="section-note">${a(ins.link, "text-link")}</p>
       </div>
     </div>
   </div>

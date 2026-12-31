@@ -92,7 +92,6 @@ export interface SiteContent {
     tabs: InstallTab[];
     copyLabel: string;
     copiedLabel: string;
-    note: string;
     link: Link;
   };
   openSource: {
@@ -362,7 +361,6 @@ export const ko: SiteContent = {
     ],
     copyLabel: "복사",
     copiedLabel: "복사됨",
-    note: "DMG로 설치한 앱은 새 버전을 스스로 내려받습니다.",
     link: { label: "DMG 다운로드와 설치 안내", href: "/download" },
   },
   openSource: {
@@ -377,11 +375,6 @@ export const ko: SiteContent = {
   faq: {
     title: "자주 묻는 질문",
     items: [
-      {
-        question: "폰에서 Mac을 직접 조작할 수 있나요?",
-        answer:
-          "네. 탭은 클릭으로 전달되고 드래그, 스크롤, 확대와 축소도 됩니다. 한글 입력과 Esc, Tab, F1–F12 같은 특수키를 쓸 수 있습니다. 특수키는 탭하면 한 번, 길게 누르면 누른 상태로 유지됩니다.",
-      },
       {
         question: "정말 무료인가요?",
         answer: `네. Mac 앱과 Android 앱 모두 무료이고 결제, 광고, 가입이 없습니다.${SOURCE_PUBLIC ? " 소스 코드도 Apache-2.0 라이선스로 공개되어 있습니다." : ""}`,
@@ -399,7 +392,7 @@ export const ko: SiteContent = {
       {
         question: "화면이 느리거나 끊기면 어떻게 하나요?",
         answer:
-          "폰 앱의 성능 모드를 빠른 반응으로 바꾸고, 5GHz Wi-Fi를 공유기 가까이에서 써 보세요. 네트워크가 흔들리면 화질이 잠깐 내려갔다가 회복됩니다.",
+          "폰 앱의 성능 모드를 Fast로 두고, 5GHz Wi-Fi를 공유기 가까이에서 써 보세요. 네트워크가 흔들리면 화질이 잠깐 내려갔다가 회복됩니다.",
       },
       {
         question: "Mac이 꺼져 있거나 잠자기 상태여도 연결되나요?",
@@ -407,19 +400,9 @@ export const ko: SiteContent = {
           "화면만 꺼진 Mac은 폰에서 깨울 수 있습니다. Mac이 잠자기에 들어가면 연결이 끊기고, 같은 네트워크에서만 'Mac 깨우기'로 깨울 수 있습니다. Mac의 '네트워크 접근 시 깨우기'가 켜져 있어야 하며 유선 연결이 가장 확실합니다. 전원이 꺼진 Mac에는 연결할 수 없습니다.",
       },
       {
-        question: "터미널과 코딩 에이전트도 쓸 수 있나요?",
-        answer:
-          "네. Mac 앱의 워크스페이스에서 프로젝트별 터미널을 열고 폰에서 이어 쓸 수 있습니다. 세션은 Mac에서 실행되므로 연결이 끊겨도 계속됩니다.",
-      },
-      {
         question: "처음 연결할 때 무엇을 확인하나요?",
         answer:
           "폰으로 Mac 화면의 QR을 스캔하면 됩니다. Mac에 승인 창이 뜨면 내 폰인지 확인하고 허용하세요. 브라우저로 접속할 때는 양쪽에 표시된 6자리 코드가 같은지 확인한 뒤 승인하세요.",
-      },
-      {
-        question: "화면 데이터가 외부로 나가나요?",
-        answer:
-          "아니요. 화면과 입력은 두 기기 사이의 암호화된 연결로만 오갑니다. 에이전트 알림은 폰을 깨우기 위해 푸시 서비스를 거치지만, 내용은 폰이 등록한 키로 암호화됩니다.",
       },
       {
         question: "Mac에서 요구하는 권한은 왜 필요한가요?",
@@ -434,7 +417,7 @@ export const ko: SiteContent = {
       {
         question: "연결이 안 되면 어떻게 하나요?",
         answer:
-          "두 기기가 같은 네트워크에 있는지, Mac 방화벽이 BeamLink를 허용하는지, 공유기의 'AP 격리'가 꺼져 있는지 확인하세요. 해결되지 않으면 앱의 진단(Diag) 화면 정보와 함께 help@getbeamlink.com 으로 보내 주세요.",
+          "두 기기가 같은 네트워크에 있는지, Mac 방화벽이 BeamLink를 허용하는지, 공유기의 'AP 격리'가 꺼져 있는지 확인하세요. 해결되지 않으면 앱의 진단 화면 정보와 함께 help@getbeamlink.com 으로 보내 주세요.",
         link: { label: "문제 해결 안내", href: "/troubleshooting" },
       },
     ],
