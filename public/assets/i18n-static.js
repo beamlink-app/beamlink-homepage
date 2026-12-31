@@ -115,13 +115,13 @@
         td53: "수신 기기의 지정된 위치에만",
         p2b: "에이전트 알림(선택): Mac에서 에이전트가 입력을 기다리거나 작업을 마치면, 세션 이름·에이전트 이름·상태가 담긴 알림을 그 폰만 열 수 있게 암호화해 BeamLink 알림 중계 서버(getbeamlink.com)와 Google FCM을 거쳐 폰으로 보냅니다. 중계 서버와 Google은 알림 내용을 볼 수 없고, 중계 서버는 아무것도 저장하지 않습니다. 폰이 꺼져 있으면 FCM이 최대 1시간 보관했다가 전달하거나 버립니다.",
         h2_3: "3. 제3자에게 제공되는 데이터",
-        p3: "BeamLink는 사용자 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다음은 앱이 연결하는 외부 서비스입니다. 업데이트 확인을 빼면 해당 기능을 쓸 때만 연결합니다.",
+        p3: "BeamLink는 사용자 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다음은 앱이 연결하는 외부 서비스입니다. 업데이트 확인과 아래에 적은 Firebase 설치 ID 등록을 빼면 해당 기능을 쓸 때만 연결합니다.",
         li3_1:
           '<strong>Google Play</strong> — 앱 업데이트, 그리고 사용자가 "진단 데이터 자동 전송"에 동의한 경우 크래시 보고서. 이는 Google의 정책에 따라 처리됩니다.',
         li3_2:
           "<strong>Mac 앱 업데이트</strong> — 새 버전을 확인하고 내려받을 때 getbeamlink.com에 접속합니다. 이 사이트는 Cloudflare에서 운영합니다.",
         li3_3:
-          "<strong>Google Firebase Cloud Messaging(FCM)</strong> — 에이전트 알림을 허용한 경우 알림을 폰에 전달합니다. 알림 내용은 암호화되어 Google이 볼 수 없으며, 푸시 토큰과 전달 처리는 Google의 정책에 따라 처리됩니다.",
+          "<strong>Google Firebase Cloud Messaging(FCM)</strong> — 에이전트 알림을 허용한 경우 알림을 폰에 전달합니다. 알림 내용은 암호화되어 Google이 볼 수 없으며, 푸시 토큰과 전달 처리는 Google의 정책에 따라 처리됩니다. 앱 버전에 따라 알림을 허용하지 않아도 앱을 켤 때 Firebase가 앱 설치를 구분하는 ID와 기기 모델, OS 버전 같은 기본 정보를 Google에 보낼 수 있습니다. 이 ID로 사용자나 기기를 식별하지는 않습니다.",
         li3_4:
           "<strong>GitHub, Linear</strong> — Mac 앱에서 이슈와 PR 기능을 쓰면 사용자의 계정으로 해당 서비스에 직접 연결합니다.",
         li3_5:
@@ -185,13 +185,13 @@
         td53: "Only to a chosen location on the receiving device",
         p2b: "Agent alerts (optional): when an agent on your Mac is waiting for input or has finished, an alert with the session name, agent name, and status is encrypted so only your phone can open it, then sent through the BeamLink alert relay (getbeamlink.com) and Google FCM. Neither the relay nor Google can read it, and the relay stores nothing. If your phone is offline, FCM holds the alert for up to one hour, then delivers or drops it.",
         h2_3: "3. Data shared with third parties",
-        p3: "BeamLink never sells or shares your data with third parties. The apps connect to the outside services below. Except for update checks, they do so only when you use the related feature:",
+        p3: "BeamLink never sells or shares your data with third parties. The apps connect to the outside services below. Except for update checks and the Firebase installation ID described below, they do so only when you use the related feature:",
         li3_1:
           "<strong>Google Play</strong> — app updates and crash reports if you've enabled \"Automatic diagnostic data\" in Play settings. Handled per Google's policies.",
         li3_2:
           "<strong>Mac app updates</strong> — the Mac app connects to getbeamlink.com to check for and download new versions. The site is hosted on Cloudflare.",
         li3_3:
-          "<strong>Google Firebase Cloud Messaging (FCM)</strong> — delivers agent alerts to your phone if you allow them. Alert contents are encrypted so Google cannot read them; the push token and delivery are handled under Google's policies.",
+          "<strong>Google Firebase Cloud Messaging (FCM)</strong> — delivers agent alerts to your phone if you allow them. Alert contents are encrypted so Google cannot read them; the push token and delivery are handled under Google's policies. Depending on the app version, Firebase may send Google an ID for this installation and basic details such as the device model and OS version when the app starts, even if you haven't allowed notifications. The ID does not identify you or your device.",
         li3_4:
           "<strong>GitHub, Linear</strong> — when you use issues and pull requests in the Mac app, it connects directly to those services with your account.",
         li3_5:

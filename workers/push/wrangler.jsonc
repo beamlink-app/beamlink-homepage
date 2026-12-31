@@ -24,5 +24,7 @@
       "simple": { "limit": 30, "period": 60 }
     }
   ],
-  "observability": { "enabled": true, "head_sampling_rate": 1 }
+  // Stored request logs would keep the client IP for days, and the privacy page
+  // says the relay stores nothing. For live debugging: npx wrangler tail beamlink-push
+  "observability": { "enabled": false }
 }

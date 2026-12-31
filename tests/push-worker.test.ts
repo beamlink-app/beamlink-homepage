@@ -1,4 +1,5 @@
 import { beforeAll, beforeEach, describe, expect, test } from "bun:test";
+import { readFileSync } from "node:fs";
 import {
   type PushDeps,
   type PushEnv,
@@ -34,6 +35,14 @@ interface Call {
   url: string;
   init: RequestInit | undefined;
 }
+
+test("the relay keeps no request logs, as the privacy page says", () => {
+  const config = readFileSync(
+    new URL("../workers/push/wrangler.jsonc", import.meta.url),
+    "utf8",
+  );
+  expect(config).toMatch(/"observability":\s*\{\s*"enabled":\s*false\s*\}/);
+});
 
 let publicKey: CryptoKey;
 let serviceAccountJson: string;
