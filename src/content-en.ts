@@ -243,7 +243,7 @@ export const en: SiteContent = {
     items: [
       {
         question: "Is it really free?",
-        answer: `Yes. The Mac and Android apps are both free, with no payments, ads or sign-up.${SOURCE_PUBLIC ? " The source code is public under the Apache-2.0 license." : ""}`,
+        answer: `Yes. Every feature of the Mac and Android apps is free, with no ads or sign-up. You can sponsor the development from the Android app's settings if you like, but it unlocks nothing.${SOURCE_PUBLIC ? " The source code is public under the Apache-2.0 license." : ""}`,
       },
       {
         question: "Which devices can I use?",

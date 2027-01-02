@@ -81,7 +81,7 @@
         eyebrow: "Privacy",
         back: "← BeamLink 홈",
         title: "개인정보처리방침",
-        updated: "최종 업데이트: 2026년 12월 31일",
+        updated: "최종 업데이트: 2027년 1월 2일",
         summaryTitle: "요약:",
         summary:
           "BeamLink는 클라우드 서버 없이 기기 간 직접 연결(P2P)로 동작합니다. 회원가입, 계정, 이메일 수집이 없으며, 화면·입력·파일·클립보드 데이터는 회사 서버를 거치지 않고 사용자의 Mac과 Android 기기 사이에서만 직접 전송됩니다. 예외로, Android 앱에서 에이전트 알림을 허용하면 알림 전달을 위해 암호화된 알림과 푸시 토큰이 BeamLink 알림 중계 서버와 Google FCM을 거칩니다.",
@@ -117,7 +117,7 @@
         h2_3: "3. 제3자에게 제공되는 데이터",
         p3: "BeamLink는 사용자 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다음은 앱이 연결하는 외부 서비스입니다. 업데이트 확인과 아래에 적은 Firebase 설치 ID 등록을 빼면 해당 기능을 쓸 때만 연결합니다.",
         li3_1:
-          '<strong>Google Play</strong> — 앱 업데이트, 그리고 사용자가 "진단 데이터 자동 전송"에 동의한 경우 크래시 보고서. 이는 Google의 정책에 따라 처리됩니다.',
+          '<strong>Google Play</strong> — 앱 업데이트, 그리고 사용자가 "진단 데이터 자동 전송"에 동의한 경우 크래시 보고서. 설정에서 개발을 후원하면 결제는 Google Play가 처리하며, 앱은 카드 번호 같은 결제 수단 정보를 받지 않습니다. 이는 Google의 정책에 따라 처리됩니다.',
         li3_2:
           "<strong>Mac 앱 업데이트</strong> — 새 버전을 확인하고 내려받을 때 getbeamlink.com에 접속합니다. 이 사이트는 Cloudflare에서 운영합니다.",
         li3_3:
@@ -139,7 +139,7 @@
         li5_2:
           "<strong>Android</strong> — 로컬 네트워크 접근, 카메라(QR 스캔), 알림(에이전트 입력 필요·작업 종료 알림). 파일은 사용자가 선택 창에서 고른 것만 읽고 씁니다.",
         h2_6: "6. 데이터 보관 및 삭제",
-        p6: "BeamLink 서버에 저장되는 사용자 데이터는 없습니다(알림 중계 서버도 저장하지 않습니다). 페어링된 기기 정보와 로컬 로그는 각 기기에 저장되며, 페어링 정보는 앱의 기기 목록에서 지울 수 있습니다. Android에서는 앱을 삭제하면 앱에 저장된 데이터도 함께 지워집니다. Mac에서는 앱을 삭제해도 설정, 페어링 정보, 터미널 기록, 로그가 남습니다. 직접 지우려면 <code>~/Library/Application Support/BeamLink</code>와 <code>~/Library/Logs/BeamLink</code> 폴더, <code>~/Library/Preferences/com.beamlink.mac.plist</code> 파일을 삭제하세요. Linear 키나 다른 Mac의 접속 정보를 저장했다면 키체인 접근 앱에서 이름에 beamlink가 들어간 항목도 삭제하세요.",
+        p6: "BeamLink 서버에 저장되는 사용자 데이터는 없습니다(알림 중계 서버도 저장하지 않습니다). 페어링된 기기 정보와 로컬 로그는 각 기기에 저장되며, 페어링 정보는 앱의 기기 목록에서 지울 수 있습니다. Android에서는 앱을 삭제하면 앱에 저장된 데이터도 함께 지워집니다. Mac에서는 앱을 삭제해도 설정, 페어링 정보, 터미널 기록, 로그, 폰에서 터미널로 올린 파일이 남습니다. 직접 지우려면 <code>~/Library/Application Support/BeamLink</code>, <code>~/Library/Logs/BeamLink</code>, <code>~/.beamlink/uploads</code> 폴더와 <code>~/Library/Preferences/com.beamlink.mac.plist</code> 파일을 삭제하세요. Linear 키나 다른 Mac의 접속 정보를 저장했다면 키체인 접근 앱에서 이름에 beamlink가 들어간 항목도 삭제하세요.",
         h2_7: "7. 아동의 개인정보",
         p7: "BeamLink는 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.",
         h2_8: "8. 정책 변경",
@@ -150,7 +150,7 @@
         eyebrow: "Privacy",
         back: "← BeamLink home",
         title: "Privacy Policy",
-        updated: "Last updated: December 31, 2026",
+        updated: "Last updated: January 2, 2027",
         summaryTitle: "Summary:",
         summary:
           "BeamLink works over direct device-to-device (P2P) connections, with no cloud server. There's no sign-up, account, or email collection, and your screen, input, file, and clipboard data is sent directly between your Mac and Android device — never through a company server. The one exception: if you allow agent alerts in the Android app, encrypted alerts and a push token pass through the BeamLink alert relay and Google FCM to reach your phone.",
@@ -187,7 +187,7 @@
         h2_3: "3. Data shared with third parties",
         p3: "BeamLink never sells or shares your data with third parties. The apps connect to the outside services below. Except for update checks and the Firebase installation ID described below, they do so only when you use the related feature:",
         li3_1:
-          "<strong>Google Play</strong> — app updates and crash reports if you've enabled \"Automatic diagnostic data\" in Play settings. Handled per Google's policies.",
+          "<strong>Google Play</strong> — app updates and crash reports if you've enabled \"Automatic diagnostic data\" in Play settings. If you sponsor the development from the settings, Google Play handles the payment and the app never receives payment details such as card numbers. Handled per Google's policies.",
         li3_2:
           "<strong>Mac app updates</strong> — the Mac app connects to getbeamlink.com to check for and download new versions. The site is hosted on Cloudflare.",
         li3_3:
@@ -209,7 +209,7 @@
         li5_2:
           "<strong>Android</strong> — local network access, the camera (to scan the QR code), and notifications (agent input-needed and finished alerts). The app reads and writes only the files you choose in the file picker.",
         h2_6: "6. Data retention and deletion",
-        p6: "BeamLink stores no user data on a server (the alert relay stores nothing either). Paired device info and local logs live on each device, and you can remove pairings from the device list in the app. On Android, uninstalling the app also deletes the data stored in it. On the Mac, settings, pairings, terminal history, and logs remain after you delete the app. To remove them, delete the folders <code>~/Library/Application Support/BeamLink</code> and <code>~/Library/Logs/BeamLink</code> and the file <code>~/Library/Preferences/com.beamlink.mac.plist</code>. If you saved a Linear key or connections to other Macs, also delete the items with beamlink in their name in the Keychain Access app.",
+        p6: "BeamLink stores no user data on a server (the alert relay stores nothing either). Paired device info and local logs live on each device, and you can remove pairings from the device list in the app. On Android, uninstalling the app also deletes the data stored in it. On the Mac, settings, pairings, terminal history, logs, and files uploaded from the phone into a terminal remain after you delete the app. To remove them, delete the folders <code>~/Library/Application Support/BeamLink</code>, <code>~/Library/Logs/BeamLink</code>, and <code>~/.beamlink/uploads</code> and the file <code>~/Library/Preferences/com.beamlink.mac.plist</code>. If you saved a Linear key or connections to other Macs, also delete the items with beamlink in their name in the Keychain Access app.",
         h2_7: "7. Children's privacy",
         p7: "BeamLink is not directed at children under 13 and does not knowingly collect personal information from them.",
         h2_8: "8. Policy changes",
@@ -443,6 +443,16 @@
           "폰의 터미널에서 고른 파일과 이미지를 받아 그 경로를 입력창에 넣습니다. 파일은 프로젝트 밖의 ~/.beamlink/uploads에 보관합니다.",
         vm1277l3:
           "같은 폴더에서 Claude Code를 여러 개 띄워도 터미널마다 자기 서브에이전트를 보여 줍니다.",
+        va1239l1:
+          "앱을 열면 워크스페이스가 바로 보입니다. 등록한 모든 Mac에 함께 연결해 터미널을 한 화면에서 보고, Mac마다 접고 펼 수 있습니다.",
+        va1239l2:
+          "최근에 쓰던 터미널은 이어하기 카드에서, 답을 기다리는 에이전트는 그 아래 목록에서 바로 엽니다.",
+        va1239l3:
+          "지난 에이전트 알림을 모아 보는 알림함이 생겼고, 앱을 보고 있을 때는 시스템 알림 대신 앱 안에서 알려 줍니다.",
+        va1239l4:
+          "Claude Code와 XITA 세션의 서브에이전트를 보고, 폰의 사진과 파일을 터미널 입력창에 바로 올릴 수 있습니다. Mac 앱 0.12.0-beta.77 이상이 필요합니다.",
+        va1239l5:
+          "설정을 워크스페이스 중심으로 정리했고, 원하면 설정에서 개발을 후원할 수 있습니다. 모든 기능은 그대로 무료입니다.",
         vm1276l1:
           "사이드바에서 git 저장소는 워크트리가 하나뿐이어도 기본 폴더 행과 지금 브랜치를 보여 줍니다. 다른 Mac의 프로젝트에도 똑같이 적용됩니다.",
         vm1276l2:
@@ -946,6 +956,16 @@
           "Files and images picked in the phone's terminal arrive on the Mac and their paths go into the prompt. They are kept outside the project, in ~/.beamlink/uploads.",
         vm1277l3:
           "With several Claude Code sessions in one folder, each terminal shows its own subagents.",
+        va1239l1:
+          "The app opens in the workspace. It connects to every Mac you added and shows their terminals on one screen, in sections you can fold.",
+        va1239l2:
+          "Continue recent terminals from a card, and open agents waiting for an answer from the list below it.",
+        va1239l3:
+          "A new list keeps past agent alerts, and while you are looking at the app alerts appear inside it instead of as system notifications.",
+        va1239l4:
+          "See the subagents of Claude Code and XITA sessions, and send photos and files from the phone straight into a terminal's prompt. Needs the Mac app 0.12.0-beta.77 or later.",
+        va1239l5:
+          "Settings now start with the workspace, and you can sponsor the development there if you like. Every feature stays free.",
         vm1276l1:
           "The sidebar shows the main folder row and its current branch for every git repository, even with a single worktree. Projects on other Macs work the same way.",
         vm1276l2: "The project list in the browser now has the same layout.",

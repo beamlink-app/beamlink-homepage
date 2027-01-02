@@ -378,7 +378,7 @@ export const ko: SiteContent = {
     items: [
       {
         question: "정말 무료인가요?",
-        answer: `네. Mac 앱과 Android 앱 모두 무료이고 결제, 광고, 가입이 없습니다.${SOURCE_PUBLIC ? " 소스 코드도 Apache-2.0 라이선스로 공개되어 있습니다." : ""}`,
+        answer: `네. Mac 앱과 Android 앱의 모든 기능이 무료이고 광고와 가입이 없습니다. 원하면 Android 앱 설정에서 개발을 후원할 수 있지만, 후원해도 달라지는 기능은 없습니다.${SOURCE_PUBLIC ? " 소스 코드도 Apache-2.0 라이선스로 공개되어 있습니다." : ""}`,
       },
       {
         question: "어떤 기기에서 쓸 수 있나요?",
