@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test";
+import { existsSync } from "node:fs";
 import {
   BANNED_CLAIMS_EN,
   type SiteContent,
@@ -19,7 +20,8 @@ function skeleton(value: unknown, key = ""): unknown {
   }
   if (typeof value === "string") {
     return ["href", "image", "light", "dark", "id"].includes(key)
-      ? value
+      ? // 앱 글자가 보이는 이 사진만 언어별로 따로 찍는다.
+        value.replace("/ws-phone-en", "/ws-phone")
       : "글";
   }
   return value;
@@ -29,6 +31,13 @@ describe("english site content", () => {
   test("english mirrors the korean structure", () => {
     expect(designDirectionEn.length).toBeGreaterThan(0);
     expect(skeleton(en)).toEqual(skeleton(ko));
+  });
+
+  test("english captures exist on disk", () => {
+    for (const { shot } of en.workspace.figures) {
+      expect(existsSync(`public${shot.image}`) ? "" : shot.image).toBe("");
+      expect(existsSync(`public${shot.dark}`) ? "" : shot.dark).toBe("");
+    }
   });
 
   test("shell commands match and the agent prompt points to SKILL.md", () => {

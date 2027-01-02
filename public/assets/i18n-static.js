@@ -346,7 +346,7 @@
         h2note:
           "Tailscale을 거치더라도 화면 데이터는 BeamLink 서버가 아닌 두 기기 사이의 암호화된 경로로만 이동합니다.",
         h3: "3. 화면이 느리거나 끊길 때",
-        h3l1: "<strong>성능 모드를 'Fast'로 변경:</strong> Android 앱 설정의 성능 모드는 Fast(720p60 · 낮은 지연)가 기본값이고 가장 가볍습니다. 다른 모드로 바꿨다면 Fast로 되돌려 보세요. Quality(1080p60)는 네트워크가 충분히 빠를 때만 켜세요.",
+        h3l1: "<strong>성능 모드를 'Fast'로 변경:</strong> Android 앱의 <strong>설정 → 화면 연결 설정</strong>에 있는 성능 모드는 Fast(720p60 · 낮은 지연)가 기본값이고 가장 가볍습니다. 다른 모드로 바꿨다면 Fast로 되돌려 보세요. Quality(1080p60)는 네트워크가 충분히 빠를 때만 켜세요.",
         h3l2: "<strong>5GHz Wi-Fi 사용:</strong> 2.4GHz보다 혼잡이 적어 지연이 안정적입니다. 공유기와 두 기기가 가까울수록 좋습니다.",
         h3l3: "<strong>화면 위 숫자 확인:</strong> 연결 중 화면에 표시되는 지연 시간(ms)이 튀는 구간이 보이면 네트워크 품질 문제입니다. 숫자가 안정적인데 느리다면 Mac 측 부하를 의심해 보세요.",
         h3l4: "<strong>적응형 화질:</strong> 네트워크가 흔들리면 BeamLink가 화질을 스스로 낮췄다가 회복합니다. 일시적인 화질 저하는 정상 동작입니다.",
@@ -364,7 +364,7 @@
         h6l2: "<strong>Wi-Fi 신호 확인:</strong> 공유기에서 멀어지면 세션이 끊길 수 있습니다. 끊기면 앱이 자동으로 다시 연결을 시도하고, 저장된 기기는 주소가 바뀌어도 다시 찾아 연결합니다.",
         h6l3: "<strong>네트워크 전환 직후:</strong> Wi-Fi를 바꾸거나 VPN을 켜고 끈 직후에는 한 번 수동으로 재연결해 주세요.",
         contact:
-          '그래도 해결되지 않으면: 앱의 진단 화면에서 연결 상태와 지연 시간을 확인할 수 있습니다. 화면에 보이는 정보와 함께 <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a> 으로 문의해 주세요.',
+          '그래도 해결되지 않으면: Android 앱의 설정 → 앱 정보 → 진단에서 연결 상태와 지연 시간을 확인할 수 있습니다. 화면에 보이는 정보와 함께 <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a> 으로 문의해 주세요.',
         contactLogs:
           "빠른 해결을 위해 Mac 앱 로그를 함께 보내주시면 좋아요. Finder에서 <code>~/Library/Logs/BeamLink/app.log</code> 를 첨부해 주세요. 앱이 강제 종료됐다면 <code>~/Library/Logs/DiagnosticReports</code> 의 <code>BeamLinkApp-*.ips</code> 파일도 같이 보내주세요.",
       },
@@ -408,7 +408,7 @@
         h2note:
           "Even over Tailscale, screen data travels only through an encrypted path between your two devices — never through a BeamLink server.",
         h3: "3. Screen is slow or stutters",
-        h3l1: "<strong>Switch performance mode to 'Fast':</strong> Fast (720p60 · low latency) is the default performance mode in the Android app settings and runs lightest. If you changed the mode, go back to Fast. Use Quality (1080p60) only when your network is fast enough.",
+        h3l1: "<strong>Switch performance mode to 'Fast':</strong> Fast (720p60 · low latency) is the default performance mode and runs lightest. It is in the Android app under <strong>Settings → Screen connection settings</strong>. If you changed the mode, go back to Fast. Use Quality (1080p60) only when your network is fast enough.",
         h3l2: "<strong>Use 5GHz Wi-Fi:</strong> Less congestion than 2.4GHz, so latency stays stable. Closer to the router is better for both devices.",
         h3l3: "<strong>Watch the number on screen:</strong> If the latency (ms) shown during a session spikes, that's a network-quality issue. If the number is stable but it still feels slow, suspect the Mac's load.",
         h3l4: "<strong>Adaptive quality:</strong> When the network wavers, BeamLink lowers quality on its own, then recovers. A temporary drop in quality is normal behavior.",
@@ -426,7 +426,7 @@
         h6l2: "<strong>Check Wi-Fi signal:</strong> Moving away from the router can drop the session. When it drops, the app reconnects automatically, and saved devices are found again even if their address changed.",
         h6l3: "<strong>Right after a network change:</strong> If you switch Wi-Fi or toggle a VPN, reconnect manually once.",
         contact:
-          'Still stuck? The Diagnostics (Diag) screen in the app shows connection status and latency. Send that info along with your question to <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a>.',
+          'Still stuck? Settings → About → Diagnostics in the Android app shows connection status and latency. Send that info along with your question to <a href="mailto:help@getbeamlink.com">help@getbeamlink.com</a>.',
         contactLogs:
           "For faster help, attach the Mac app log too: open <code>~/Library/Logs/BeamLink/app.log</code> in Finder. If the app force-quit, also include <code>BeamLinkApp-*.ips</code> from <code>~/Library/Logs/DiagnosticReports</code>.",
       },

@@ -16,7 +16,7 @@ import recentUpdates from "./updates.json";
 export const designDirectionEn =
   "A free remote desktop for seeing and controlling your Mac from an Android phone. Devices connect directly, with no account and no cloud.";
 
-/** 화면 파일은 두 언어가 같이 쓴다. 설명 글만 따로 둔다. */
+/** 화면 파일은 두 언어가 같이 쓴다(폰 워크스페이스만 예외). 설명 글만 따로 둔다. */
 function figureShot(id: string): Shot {
   const figure = ko.workspace.figures.find((f) => f.id === id);
   if (!figure) throw new Error(`unknown figure: ${id}`);
@@ -136,10 +136,13 @@ export const en: SiteContent = {
         id: "phone",
         title: "The same session on the phone",
         description:
-          "Sessions run on the Mac. Pick them up on the phone; they keep running if the connection drops.",
+          "Pick up the terminals of every Mac you added on one screen, and send photos and files into them. They keep running if the connection drops.",
         shot: {
           ...figureShot("phone"),
-          alt: "Continuing a Mac terminal session in the BeamLink app on the phone.",
+          // 앱 화면의 글자가 보이는 사진이라 영어 화면을 따로 쓴다.
+          image: "/assets/shots/ws-phone-en.webp",
+          dark: "/assets/shots/ws-phone-en-dark.webp",
+          alt: "The BeamLink app on the phone showing the terminals of two Macs and an agent waiting for an answer.",
         },
       },
     ],
@@ -147,7 +150,7 @@ export const en: SiteContent = {
       {
         title: "Agent notifications",
         description:
-          "Your phone tells you when an agent like Claude Code or Codex finishes or needs an answer.",
+          "Your phone tells you when an agent like Claude Code or Codex finishes or needs an answer, and keeps past alerts in a list. It shows Claude Code's subagents too.",
       },
       {
         title: "Sessions that stay up",

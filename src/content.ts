@@ -258,10 +258,10 @@ export const ko: SiteContent = {
         id: "phone",
         title: "폰에서 같은 세션",
         description:
-          "세션은 Mac에서 실행됩니다. 폰에서 이어 쓰고, 연결이 끊겨도 작업은 계속됩니다.",
+          "등록한 모든 Mac의 터미널을 한 화면에서 이어 쓰고, 폰의 사진과 파일도 바로 올립니다. 연결이 끊겨도 작업은 계속됩니다.",
         shot: {
           ...shot("ws-phone"),
-          alt: "폰의 BeamLink 앱에서 Mac의 터미널 세션을 이어 쓰는 화면.",
+          alt: "폰의 BeamLink 앱. Mac 두 대의 터미널과 답을 기다리는 에이전트가 한 화면에 보인다.",
           ...PHONE,
         },
       },
@@ -270,7 +270,7 @@ export const ko: SiteContent = {
       {
         title: "에이전트 알림",
         description:
-          "Claude Code, Codex 같은 에이전트가 작업을 마치거나 답을 기다리면 폰으로 알립니다.",
+          "Claude Code, Codex 같은 에이전트가 작업을 마치거나 답을 기다리면 폰으로 알리고, 지난 알림은 알림함에 모읍니다. Claude Code의 서브에이전트도 폰에서 봅니다.",
       },
       {
         title: "끊기지 않는 세션",
