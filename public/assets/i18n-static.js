@@ -437,6 +437,12 @@
         back: "← BeamLink 홈",
         title: "변경 내역",
         subtitle: "BeamLink 앱과 Mac 호스트의 업데이트를 버전별로 모았습니다.",
+        vm1277l1:
+          "폰 앱이 Claude Code와 XITA 세션의 서브에이전트와 그 상태를 보여 줄 수 있습니다. Mac이 잠겨 있거나 창이 닫혀 있어도 됩니다.",
+        vm1277l2:
+          "폰의 터미널에서 고른 파일과 이미지를 받아 그 경로를 입력창에 넣습니다. 파일은 프로젝트 밖의 ~/.beamlink/uploads에 보관합니다.",
+        vm1277l3:
+          "같은 폴더에서 Claude Code를 여러 개 띄워도 터미널마다 자기 서브에이전트를 보여 줍니다.",
         vm1276l1:
           "사이드바에서 git 저장소는 워크트리가 하나뿐이어도 기본 폴더 행과 지금 브랜치를 보여 줍니다. 다른 Mac의 프로젝트에도 똑같이 적용됩니다.",
         vm1276l2:
@@ -934,6 +940,12 @@
         back: "← BeamLink home",
         title: "Changelog",
         subtitle: "Every update to the BeamLink app and Mac host, by version.",
+        vm1277l1:
+          "The phone app can show the subagents of Claude Code and XITA sessions and how they are doing, also while the Mac is locked or its window is closed.",
+        vm1277l2:
+          "Files and images picked in the phone's terminal arrive on the Mac and their paths go into the prompt. They are kept outside the project, in ~/.beamlink/uploads.",
+        vm1277l3:
+          "With several Claude Code sessions in one folder, each terminal shows its own subagents.",
         vm1276l1:
           "The sidebar shows the main folder row and its current branch for every git repository, even with a single worktree. Projects on other Macs work the same way.",
         vm1276l2: "The project list in the browser now has the same layout.",
